@@ -45,9 +45,9 @@ If the modification is too small (such as oe variable value or one code line) th
 could have only a title. However, for meaningful modifications, the commits should have title and message as
 described above.  
 
-Evite comentar o código para explicar a lógica de suas modificações, isto pode ser feito
-nas mensagens de commit mais extensivamente. Se a sua explicação for muito longa (mais de dois parágrafos),
-é melhor dividir as alterações em mais commits com mensagens mais claras e curtas.
+It is recommended to avoid explanation of your modifications logic in the source file with comments.
+this can be done with clear commit messages extensively. If your explanation is long (more then two paragraphs),
+is better to separate this modifications in two commits with clearer and shorter commit messages.
 
 Utilize nomes de variáveis e funções claros e com contexto, em camelCase para funções
 e caixa alta para variáveis.
