@@ -16,3 +16,4 @@ the optimized ones.
 ### Releases
 
 - [v1.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Stable release)
+  - [Usage examples](https://github.com/Dirack/vfsa/tree/master/usage_examples)
