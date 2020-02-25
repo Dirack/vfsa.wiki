@@ -4,7 +4,7 @@
 
 ![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/images/crs.png)
 
-The image above is a schematic representation os a zero offset CRS reflection traveltime surface (in green). This
+The image above is a schematic representation of a zero offset CRS reflection traveltime surface (in green). This
 CRS surface is determined by 3 parameters (RN, RNIP and BETA) associated with a normal ray (in red)
 and with a CMP in the aquisition surface (P0 point, in red also).
 
@@ -25,5 +25,10 @@ the optimized ones.
 ### Dependencies
 
 * The vfsa programs are designed for the Madagascar
-seismic processing package. In order to use them, you should install the 
+seismic processing package. In order to use them, you should install the actual
 [Madagascar stable version](http://www.ahay.org/wiki/Installation).
+
+### Installation
+
+Follow the steps in the [Installation](https://github.com/Dirack/vfsa#installation) section of
+our README to add the programs in the current version of your Madagascar package.
