@@ -1,39 +1,37 @@
-## Como contribuir com este projeto?
+## How to contribute with this project?
 
-A seguir a descrição detalhada do passo-a-passo para contribuir com este projeto:
+Please follow the steps above:
 
-**1. Faça o _fork_ do projeto em <https://github.com/Dirack/Shellinclude/fork>**
+**1. _fork_ the project in <https://github.com/Dirack/vfsa/fork>**
 
-Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
-concorda com os termos dispostos nesta Licença de uso.
+This is an open source project, distributed above GPL3 License. If you fork it, you automatically
+agree with the terms disposed in this License.
 
-**2. Crie uma _branch_ para sua modificação.**
+**2. Create a _branch_ for your new feature.**
 
-Use um nome de branch claro e com contexto. Exemplo, 'feature/saidaProgramaMorseEmJSON' é melhor que
+Use  a clear branch name with context. Example, 'feature/parseOutputProgramMorseinJSON' is better than
 'feature/morse'.
 
-Adicione cabeçalhos aos seus códigos fonte ou modifique os cabeçalhos já existentes seguindo o template
-abaixo:
+Add headers in your source code or modify the existent ones following the template bellow:
 
 ```sh
 #!/bin/bash
 #
-# nomeDoPrograma (Shell Script)
+# programName (Shell Script)
 #
-# Dependências: -lynx. Utilize 'sudo apt-get install lynx' para instalar.
+# Dependencies: -lynx. Use 'sudo apt-get install lynx' to install.
 #
-# Objetivo: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual
-# no formato correto do SConstruct.
+# Purpose: Download SConstruct files from MADAGASCAR website.
 # 
 # Site: http://www.dirackslouge.online
 #
-# Versão 1.0
+# Version 1.0
 #
-# Programador: Rodolfo A. C. Neves 30/06/2019
+# Programer: Rodolfo A. C. Neves 30/06/2019
 # 
-# Email (Manutenção): rodolfo_profissional@hotmail.com
+# Email (Maintenance): rodolfo_profissional@hotmail.com
 # 
-# Licença: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
+# License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
 ```
 
 **3. Faça o _commit_ com uma mensagem clara (título de no máximo 50 caracteres e dois parágrafos de texto).**
