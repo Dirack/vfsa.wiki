@@ -41,7 +41,7 @@ in this repository is a maximum of 50 characters title and two paragraphs descri
 _Pull Requests_ with insufficient commit history will be rejected.
 If needed, use commit reference to other commits and issues in your commit message.
 
-If the modification is too small (such as oe variable value or one code line) the commit message
+If the modification is too small (such as a variable value or one code line) the commit message
 could have only a title. However, for meaningful modifications, the commits should have title and message as
 described above.  
 
@@ -49,19 +49,18 @@ It is recommended to avoid explanation of your modifications logic in the source
 this can be done with clear commit messages extensively. If your explanation is long (more then two paragraphs),
 is better to separate this modifications in two commits with clearer and shorter commit messages.
 
-Utilize nomes de variáveis e funções claros e com contexto, em camelCase para funções
-e caixa alta para variáveis.
-Exemplo, 'ARQUIVO_TEMP' é melhor que 'TMP', ou 'NOME_USUARIO' é melhor que 'NOME'.
-E 'formataNomeDiretorio' é melhor que 'fmtdir'.
+Use clear variable and function names with context, in camelCase preferably. 
+Example, for variables, 'temporaryFiles' is better than 'tmp', or 'username' is better than just 'name'.
+And for functions 'formatDirectoryName' is better than 'fmtdir'.
 
-A seguir um exemplo de commit padronizado:
+An example of a standardized commit bellow:
 
 ```
-Programa morse - enviar email pelo terminal
+Program morse - Send email from bash terminal
 
-Morse utiliza o sendemail para enviar emails através do terminal. Sua
-interface é baseada em Dialog, um programa que gera caixas de diálogo
-interativas na tela do terminal.
+Morse uses 'sendemail' to send emails throughout a shell terminal. Its
+interface is based on 'Dialog', a program that generates iterative dialog
+boxes in the shell terminal screen.
 ```
 
 **4. Faça o _Push_ das suas modificações no seu repositório.**
