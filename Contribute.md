@@ -63,15 +63,15 @@ interface is based on 'Dialog', a program that generates iterative dialog
 boxes in the shell terminal screen.
 ```
 
-**4. Faça o _Push_ das suas modificações no seu repositório.**
+**4. _Push_ your modifications in your repository.**
 
-Basta utilizar o comando a seguir:
+Use the command bellow to push:
 
 ```sh
 ~$ git push origin master
 ```
 
-**5. Crie um novo _Pull Request_ com uma descrição clara de suas modificações.**
+**5. Do a _Pull Request_ with a clear description of your modifications.**
 
 O seu Pull Request deve ter uma descrição mais detalhada das modificações e do propósito delas,
 utilize imagens e trechos de código para detalhar a sua contribuição sempre que possível.
