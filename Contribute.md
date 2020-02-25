@@ -78,5 +78,5 @@ Your Pull Request should have a clear and detailed description of your modificat
 and their purpose, use images and code snippets to detail your contribution.
 
 It is fairly recommended to add usage examples and tests in your Pull Request to increase the
-probability of acceptance. Do not forget to document this examples and tests in README files
+probability of acceptance. Do not forget to document this examples and tests with README files
 and to join then in a separated directory in your Pull Request. 
