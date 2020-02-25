@@ -1,9 +1,9 @@
-Aprenda a programar em linguagem Shell Script no nosso canal no Youtube, o 
+Learn more about progamming in our Youtube channel,
 [Geofisicando](https://www.youtube.com/watch?v=HRRfgufskaw&list=PLLCFxfe9wkl-k0w-c_1i4sdZPUYt0Yc2P&index=2&t=4s)
 
-Consulte o site oficial do pacote de processamento símsmico 
+Oficial website of the Madagascar seismic processing package
 [MADAGASCAR](http://www.ahay.org/wiki/Main_Page)
 
-Abraços,
+Thanks,
 
 Rodolfo Dirack
