@@ -30,5 +30,5 @@ seismic processing package. In order to use them, you should install the actual
 
 ### Installation
 
-Follow the steps in the [Installation](https://github.com/Dirack/vfsa#installation) section of
+* Follow the steps in the [Installation](https://github.com/Dirack/vfsa#installation) section of
 our README to add the programs in the current version of your Madagascar package.
