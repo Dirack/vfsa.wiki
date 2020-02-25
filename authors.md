@@ -1,12 +1,13 @@
-Material produzido por Rodolfo A. C. Neves (Dirack),
-integrante do Grupo de Programação Aplicada à Geofísica (GPGEOF).
+Produced by Rodolfo A. C. Neves (Dirack),
+participant of Geophysical Applied Programming Group (GPGEOF).
 
-Contato:
+Contact:
 
--Página no github [Dirack](https://github.com/Dirack).
+-Github page - [Dirack](https://github.com/Dirack).
 
--Página no github [GPGEOF](https://github.com/gpgeof).
+-Github page - [GPGEOF](https://github.com/gpgeof).
 
-**DISCLAIMER:** Este conteúdo é de cunho educacional, no intuito de auxiliar na aprendizagem da programação.
-São meramente estudos educacionais para auxiliar e ampliar o conhecimento. Sua utilização é de única e exclusiva responsabilidade de cada programador e usuário.
-O(s) autor(es) não se responsabilizam pelas consequências da utilização do material aqui disponível.
+**DISCLAIMER:** The purpose of this content is purely educational. The objective is to help in 
+the process of programming learning only. It is merely a study material to expand the programming knowledge.
+The usage responsibility is of each user and programmer entirely. The Author(s) are not in charge of any
+responsibility or consequence(s) about the usage of the available material in this repository.
