@@ -73,9 +73,9 @@ Use the command bellow to push:
 
 **5. Do a _Pull Request_ with a clear description of your modifications.**
 
-O seu Pull Request deve ter uma descrição mais detalhada das modificações e do propósito delas,
-utilize imagens e trechos de código para detalhar a sua contribuição sempre que possível.
+Your Pull Request should have a clear and detailed description of your modifications
+and their purpose, use images and code snippets to detail your contribution.
 
-Acrescentar exemplos de uso e testes ao seu Pull Request aumenta a probabilidade de aceitação.
-Não esqueça de documentar estes testes e exemplos em arquivos README e agrupá-los em um diretório
-separado.
+It is fairly recommended to add usage examples and tests in your Pull Request to increase the
+probability of acceptance. Do not forget to document this examples and tests in README files
+and to join then in a separated directory in your Pull Request. 
