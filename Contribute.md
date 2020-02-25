@@ -36,22 +36,23 @@ Add headers in your source code or modify the existent ones following the templa
 
 **3. Do a clear _commit_ message (50 characters title and two paragraphs of text body).**
 
-The commit history is so important as the source file content and feature. The commit message standard used
-in this repository is a maximum of 50 characters title and two paragraphs describing your modification.
+The commit history is so important as the source file content and feature. The standard commit message used
+in this repository has a maximum of 50 characters title and two paragraphs describing your modification.
 _Pull Requests_ with insufficient commit history will be rejected.
-If needed, use commit reference to other commits and issues in your commit message.
+If needed, use commit reference to other commits and issues inside your commit message.
 
 If the modification is too small (such as a variable value or one code line) the commit message
 could have only a title. However, for meaningful modifications, the commits should have title and message as
 described above.  
 
-It is recommended to avoid explanation of your modifications logic in the source file with comments.
-this can be done with clear commit messages extensively. If your explanation is long (more then two paragraphs),
-is better to separate this modifications in two commits with clearer and shorter commit messages.
+It is recommended _to avoid_ explanation of the logic of your modification in the source file with comments.
+this can be done with clear commit messages extensively. If your explanation is too long
+(more then two paragraphs), it is better to separate this modifications in two or more 
+commits with clearer and shorter commit messages.
 
-Use clear variable and function names with context, in camelCase preferably. 
-Example, for variables, 'temporaryFiles' is better than 'tmp', or 'username' is better than just 'name'.
-And for functions 'formatDirectoryName' is better than 'fmtdir'.
+Use clear variable and function names with context, in _camelCase_ format preferably. 
+Example for variables, 'temporaryFiles' is better than 'tmp', or 'username' is better than just 'name'.
+And for functions, 'formatDirectoryName' is better than 'fmtdir'.
 
 An example of a standardized commit bellow:
 
