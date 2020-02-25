@@ -34,11 +34,12 @@ Add headers in your source code or modify the existent ones following the templa
 # License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
 ```
 
-**3. Faça o _commit_ com uma mensagem clara (título de no máximo 50 caracteres e dois parágrafos de texto).**
+**3. Do a clear _commit_ message (50 characters title and two paragraphs of text body).**
 
-O histórico de commits é tão importante para este repositório quanto o conteúdo de suas modificações. O padrão
-Aqui utilizado é de mensagens de commit com o título de no máximo 50 caracteres e um a dois parágrafos descrevendo cada modificação. _Pull Requests_ com histórico de commits insuficiente serão rejeitados.
-Faça referências a outros commits e issues se for necessário.
+The commit history is so important as the source file content and feature. The commit message standard used
+in this repository is a maximum of 50 characters title and two paragraphs describing your modification.
+_Pull Requests_ with insufficient commit history will be rejected.
+If needed, use commit reference to other commits and issues in your commit message.
 
 Se a modificação for muito pequena (como o valor de uma variável, ou uma linha de código) o commit poderá ter
 apenas o título da mensagem de commit. Porém, para modificações mais significativas os commits devem ter
