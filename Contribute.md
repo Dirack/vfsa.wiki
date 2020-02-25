@@ -41,9 +41,9 @@ in this repository is a maximum of 50 characters title and two paragraphs descri
 _Pull Requests_ with insufficient commit history will be rejected.
 If needed, use commit reference to other commits and issues in your commit message.
 
-Se a modificação for muito pequena (como o valor de uma variável, ou uma linha de código) o commit poderá ter
-apenas o título da mensagem de commit. Porém, para modificações mais significativas os commits devem ter
-título e mensagens como descrito no parágrafo anterior.
+If the modification is too small (such as oe variable value or one code line) the commit message
+could have only a title. However, for meaningful modifications, the commits should have title and message as
+described above.  
 
 Evite comentar o código para explicar a lógica de suas modificações, isto pode ser feito
 nas mensagens de commit mais extensivamente. Se a sua explicação for muito longa (mais de dois parágrafos),
