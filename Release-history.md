@@ -1,5 +1,5 @@
 * [v1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) - Stable release
-    * New usage example multi layers model (referenced in [issue #5](https://github.com/Dirack/vfsa/issues/5) and [issue #6](https://github.com/Dirack/vfsa/issues/6))
+    * New usage example: A multi layers model (referenced in [issue #5](https://github.com/Dirack/vfsa/issues/5) and [issue #6](https://github.com/Dirack/vfsa/issues/6))
 
 * v1.0 - Stable release
     * The first proper release
