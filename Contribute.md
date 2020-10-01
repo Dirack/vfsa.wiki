@@ -74,13 +74,13 @@ If you add a new file, it is important to add descriptive headers in the top of 
 
 ## 5. Do _Push_ of your contribution to this repository
 
-Basta utilizar o comando a seguir para fazer o push das suas alterações já commitadas para a branch correspondente no seu fork  do repositório:
+After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command:
 
 ```sh
-~$ git push origin feature/issue/3
+~$ git push origin feature/issue/ID
 ```
 
-Depois de fazer o push para o seu fork do repositório, faça o pull request para a branch correspondente deste repositório, seguindo a regra descrita no passo 3.
+After a push to your forked repository, do a _pull request_ from the correct branch in your repository to the correct branch in this repository: your branch name and pull request destined branch should follow the rules described in step 3.
 
 ## 6. Create a new _Pull Request_ with a clear description of your contribution
 
