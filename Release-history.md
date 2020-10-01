@@ -9,6 +9,4 @@
     * [Usage examples](https://github.com/Dirack/vfsa/tree/master/usage_examples)
 
 # release
-<div id="list">
-<ul><li>item1</li><li>item2</li><li>item3</li></ul>
-</div>
+<script src="https://gist.github.com/Dirack/e594c24291110900a7c304917942ed27.js"></script>
