@@ -21,10 +21,10 @@ In your forked version of this project create a new branch. The branch name shou
 - For an issue of the type _Test request_, the branch name should be 'test/issue/ID' 
 - For an issue of the type _Bug report_, the branch name should be 'hotfix/issue/ID'
 
-As branches principal e de desenvolvimento também seguem regras de nomeação:
+The default branch (master) and development branch names follow the rules below:
 
-- A branch de desenvolvimento é aberta pelo administrador do repositório, seu nome é 'develop/VERSAO' (Versão é a tag da versão atual que está sendo desenvolvida)
-- A branch principal é a master e somente o administrador pode fazer modificações nesta branch
+- The development branch is opened by the repository's administrator, and its name is 'develop/VERSION' ('VERSION' means the current tag version being developed, example 1.1.0)
+- The default branch is master and only the repository's administrator can modify it
 
 A incorporação das branches ao repositório seguem a regra do _gitflow_:
 
