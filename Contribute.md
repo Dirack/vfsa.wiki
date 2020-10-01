@@ -26,15 +26,15 @@ The default branch (master) and development branch names follow the rules below:
 - The development branch is opened by the repository's administrator, and its name is 'develop/VERSION' ('VERSION' means the current tag version being developed, example 1.1.0)
 - The default branch is master and only the repository's administrator can modify it
 
-A incorporação das branches ao repositório seguem a regra do _gitflow_:
+The branch merge follows _gitflow_ rules:
 
-- As branches a seguir são abertas e incorporadas nas branches de desenvolvimento da versão atual: Branches features, documentation e test.
+- These branches are opened and merged in the current development branch: feature, documentation, and test.
 
-- As branches a seguir são abertas e incorporadas na master: Branches develop e hotfix.
+- These branches are opened and merged in master: develop, and hotfix.
 
-- A branch master só recebe modificações de novas versões do repositório provenientes de develop e correções de bug de hotfix
+- The branch master receives modifications from develop and bug corrections from hotfix
 
-- A branch develop recebe modificações provenientes de qualquer branch, incluindo as correções de bugs da master
+- The branch develop receives modifications from any other branch, include bug corrections from master
 
 ## 4. Do clear _commit_ messages (a title with 50 characters and two paragraphs of text)
 
