@@ -74,16 +74,16 @@ If you add a new file, it is important to add descriptive headers in the top of 
 
 ## 5. _Push_ your contribution to this repository
 
-After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command (substitute \<type\> for _feature_,_documetation_,_test_, or _hostfix_, as described in step 3):
+After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command (substitute \<type\> for _feature_, _documetation_, _test_, or _hostfix_, as described in step 3):
 
 ```sh
 ~$ git push origin <type>/issue/ID
 ```
 
-After a push to your forked repository, do a _pull request_ from the correct branch in your repository to the correct branch in this repository: your base branch and destine branch names should follow the rules described in step 3.
+Then do a _pull request_ from this '\<type\>/issue/ID' branch in your repository to the correct branch in this repository: your base branch and destine branch names should follow the rules described in step 3.
 
 ## 6. Create a new _Pull Request_ with a clear description of your contribution
 
-When you click in the "pull request" button you will be redirected to a pull request template, please fill in this template with a clearer and detailed description of your modifications, use images and code snippets if you want. 
+When you click in the "pull request" button you will be redirected to a pull request template, please fill in this template with a clearer and detailed description of your modifications, use images and code snippets if you want. You do not need to delete the titles in the template. 
 
-There are some tips to increase the probability of your modifications acceptance:  Add usage examples and automatic unit tests to your contribution. You can also document these examples in a README.md and group that in a separate directory. If they are unit tests, describe expected results and acceptance criteria.
+There are some tips to increase the probability of your modifications acceptance:  Add usage examples and automatic unit tests to your contribution. You can also document these examples in a README.md and group that in a separate directory. If they are unit tests, describe expected results and acceptance criteria in the README and pull request.
