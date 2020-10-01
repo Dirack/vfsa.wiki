@@ -24,24 +24,24 @@ In your forked version of this project create a new branch. The branch name shou
 The default branch (master) and development branch names follow the rules below:
 
 - The development branch is opened by the repository's administrator, and its name is 'develop/VERSION' ('VERSION' means the current tag version being developed, example 1.1.0)
-- The default branch is master and only the repository's administrator can modify it
+- The default branch is _master_ and only the repository's administrator can modify it
 
 The branch merge follows _gitflow_ rules:
 
-- These branches are opened and merged in the current development branch: feature, documentation, and test.
+- These branches are opened and merged in the current development branch: _feature_, _documentation_, and _test_.
 
-- These branches are opened and merged in master: develop, and hotfix.
+- These branches are opened and merged in _master_: _develop_, and _hotfix_.
 
-- The branch master receives modifications from develop and bug corrections from hotfix
+- The branch _master_ receives modifications from _develop_ and bug corrections from _hotfix_
 
-- The branch develop receives modifications from any other branch, include bug corrections from master
+- The branch _develop_ receives modifications from any other branch, include bug corrections from _master_
 
 ## 4. Do clear _commit_ messages (a title with 50 characters and two paragraphs of text)
 
 The commit history is so important as its content. This repository standard for commit messages is a maximum of 50 characters title and a maximum of 2 paragraphs of text in the commit message describing the modification. _Pull Requests_ with insufficient commit history will be rejected.
 
 References to other commits are allowed and wanted, it is done adding the commit hash in the commit message.
-And a reference to the issue is required, it is done adding #ID ('ID' means issue id number) in the title of the commit message or text. Please check out the example below with a reference to issue 3 and commit 228cc06:
+And a reference to the issue is required, it is done adding #ID ('ID' means issue id number) in the title of the commit message or text. Please check out the commit message example below with a reference to issue 3 and commit 228cc06:
 
 ```
 Program morse - send email through terminal #3
