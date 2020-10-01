@@ -38,11 +38,19 @@ The branch merge follows _gitflow_ rules:
 
 ## 4. Do clear _commit_ messages (a title with 50 characters and two paragraphs of text)
 
-O histórico de commits é tão importante para este repositório quanto o conteúdo de suas modificações. O padrão
-Aqui utilizado é de mensagens de commit com o título de no máximo 50 caracteres e um a dois parágrafos descrevendo cada modificação. 
+The commit history is so important as its content. This repository standard for commit messages is a maximum of 50 characters title and a maximum of 2 paragraphs of text in the commit message describing the modification. _Pull Requests_ with insufficient commit history will be rejected.
 
-_Pull Requests_ com histórico de commits insuficiente serão rejeitados.
-Faça referências a outros commits se for necessário, a referência a issue que está sendo solucionada é obrigatória e é feita acrescentando #ID (ID da issue) na mensagem ou título do commit. 
+References to other commits are allowed and wanted, it is done adding the commit hash in the commit message.
+And a reference to the issue is required, it is done adding #ID ('ID' means issue id number) in the title of the commit message or text. Please check out the example below with a reference to issue 3 and commit 228cc06:
+
+```
+Program morse - send email through terminal #3
+
+Morse uses sendemail to send email messages through bash terminal.
+The interface is based on Dialog now. This commit resolves dependencies
+problems in commit 228cc06
+```
+
 
 Se a modificação for muito pequena (como o valor de uma variável, ou uma linha de código) o commit poderá ter
 apenas o título da mensagem de commit. Porém, para modificações mais significativas os commits devem ter
@@ -56,16 +64,6 @@ Utilize nomes de variáveis e funções claros e com contexto, de preferência c
 e caixa alta para nomes de variáveis.
 Exemplo, 'ARQUIVO_TEMP' é melhor que 'TMP', ou 'NOME_USUARIO' é melhor que 'NOME'.
 E 'formataNomeDiretorio' é melhor que 'fmtdir'.
-
-A seguir um exemplo de commit padronizado que se refere à issue 3:
-
-```
-Programa morse - enviar email pelo terminal #3
-
-Morse utiliza o sendemail para enviar emails através do terminal. Sua
-interface é baseada em Dialog, um programa que gera caixas de diálogo
-interativas na tela do terminal.
-```
 
 Outra prática importante é adicionar cabeçalhos aos seus códigos fonte, seguindo o template
 abaixo:
