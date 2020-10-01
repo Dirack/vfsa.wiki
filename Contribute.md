@@ -74,7 +74,7 @@ If you add a new file, it is important to add descriptive headers in the top of 
 
 ## 5. _Push_ your contribution to this repository
 
-After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command (substitute <type> for _feature_,_documetation_,_test_, or _hostfix_, as described in step 3):
+After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command (substitute \<type\> for _feature_,_documetation_,_test_, or _hostfix_, as described in step 3):
 
 ```sh
 ~$ git push origin <type>/issue/ID
