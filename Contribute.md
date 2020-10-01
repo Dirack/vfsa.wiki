@@ -53,33 +53,23 @@ problems in commit 228cc06
 
 If your modification is small, one variable name, or code line, for example, the commit message can have only the title. Avoid comments in the code to explain your modification, this can be done in the commit message properly. If your explanation is quite long (more than two paragraphs), it is better to split your modification into two commits or more with shorter and clear commit messages.
 
-Utilize nomes de variáveis e funções claros e com contexto, de preferência camelCase para funções
-e caixa alta para nomes de variáveis.
-Exemplo, 'ARQUIVO_TEMP' é melhor que 'TMP', ou 'NOME_USUARIO' é melhor que 'NOME'.
-E 'formataNomeDiretorio' é melhor que 'fmtdir'.
+If you add a new file, it is important to add descriptive headers in the top of your source code following the template below (This is an example for a python source code, though the required informations are the same for all source files):
 
-Outra prática importante é adicionar cabeçalhos aos seus códigos fonte, seguindo o template
-abaixo:
-
-```sh
-#!/bin/bash
+```py
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
 #
-# nomeDoPrograma (Shell Script)
-#
-# Dependências: -lynx. Utilize 'sudo apt-get install lynx' para instalar.
-#
-# Objetivo: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual
-# no formato correto do SConstruct.
+# Program Name
 # 
-# Site: http://www.dirackslouge.online
-#
-# Versão 1.0
-#
-# Programador: Rodolfo A. C. Neves 30/06/2019
+# Purpose: Test vfsa program in multiple interfaces model.
 # 
-# Email (Manutenção): rodolfo_profissional@hotmail.com
+# Site: https://dirack.github.io
 # 
-# Licença: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
+# Programer: Rodolfo A C Neves (Dirack) 26/03/2020
+# 
+# Email: rodolfo_profissional@hotmail.com
+# 
+# License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
 ```
 
 ## 5. Do _Push_ of your contribution to this repository
