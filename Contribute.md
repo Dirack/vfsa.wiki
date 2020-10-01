@@ -6,9 +6,9 @@ To contribute to this project, please follow the steps below.
 
 The easiest way to contribute to this project is by creating an issue. On the issues page, you will have 4 issues templates options to suggest a contribution: Feature request (To request a new feature), Documentation (to request a documentation update in README, new usage examples, wikis, etc), Bug report (to report bugs), and Test requests (to request tests for a feature).
 
-Escolha um template e preencha a descrição da sua solicitação. Não é necessário apagar os títulos em negrito dos templates de issues. Seja o mais claro possível, e aproveite para descrever bem a sua solicitação, utilize imagens e trechos de código se for preciso.
+Please choose one issue template and. Is not necessary to delete titles in the issues templates. Be clear in your request, and describe what do you really want in detail, use images, and code snippets if needed. 
 
-Se a sua contribuição é a solução de uma issue que já está definida, ignore este passo.
+If your contribution is for an issue already defined, please ignore this step.
 
 ## 2. Fork this project in <https://github.com/Dirack/vfsa/fork>
 
