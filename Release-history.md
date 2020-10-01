@@ -1,12 +1,33 @@
-* [v1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) - Stable release
-    * New usage example: A multi layers model (referenced in [issue #5](https://github.com/Dirack/vfsa/issues/5) and [issue #6](https://github.com/Dirack/vfsa/issues/6))
+## UNRELEASED
 
-* [v1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) - Stable release
-    * The first proper release
-    * Available in the [Madasgacar package](https://github.com/ahay/src/tree/master/user/dirack)
-    * Program sfvfsacrsnh: Complete global optimization of the CRS parameters RN, RNIP and BETA using vfsa and non-hyperbolic CRS.
-    * Program sfnhcrssurf: Obtain the non-hyperbolic CRS traveltime surface.
-    * [Usage examples](https://github.com/Dirack/vfsa/tree/master/usage_examples)
+## [1.1.2] - 2020-04-27
 
-# release
-<script src="https://gist.github.com/Dirack/e594c24291110900a7c304917942ed27.js"></script>
+### Added
+
+- This changelog file.
+- Badges from shields.io of the Madagascar version and of this package release version (73693ed)
+- Reproducible paper explaining Kirchoff modeling Resolve #13 (a27f1b0)
+
+## RELEASED
+
+## [1.1.1] - 2020-02-24
+
+### Added
+
+- Test vfsa with a multi layer model Resolve #6 (9a4cf4b)
+- Travis CI automatic test Resolve #8 (43a58c3)
+- Configure Dockerfile to build new version package (64f2bac)
+
+## [1.0.0] - 2020-02-25
+
+### Added
+
+- Usage example of sfvfsacrsnh and sfnhcrssurf (d56f81b)
+- Add programs sfvfsacrsnh and sfnhcrssurf (4143d34)
+- Added to the [Madasgacar package](https://github.com/ahay/src/tree/master/user/dirack)
+
+## Release list
+
+- [unreleased](https://github.com/Dirack/vfsa/compare/v1.1.1...develop/1.1.2)
+- [1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1)
+- [1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.1.1)
