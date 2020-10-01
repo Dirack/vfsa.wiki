@@ -14,12 +14,12 @@ This is an open-source project, distributed bellow the GPL3 License. When you fo
 
 ## 3. Create a _branch_ for your contribution (name it using gitflow).
 
-No seu fork do projeto, crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1 da seguinte maneira (ID é o número da issue): 
+In your forked version of this project create a new branch. The branch name should be a reference to the issue you created in step 1 in the following way ('ID' means the issue id number):
 
-- Se a issue que você criou é uma _Feature request_, o nome da branch será 'feature/issue/ID' 
-- Se a issue que você criou é uma _Documentation request_, o nome da branch será 'documentation/issue/ID' 
-- Se a issue que você criou é uma _Test request_, o nome da branch será 'test/issue/ID' 
-- Se a issue que você criou é uma _Bug report_, o nome da branch será 'hotfix/issue/ID'
+- For an issue of the type _Feature request_, the branch name should be 'feature/issue/ID' 
+- For an issue of the type _Documentation request_, the branch name should be 'documentation/issue/ID' 
+- For an issue of the type _Test request_, the branch name should be 'test/issue/ID' 
+- For an issue of the type _Bug report_, the branch name should be 'hotfix/issue/ID'
 
 As branches principal e de desenvolvimento também seguem regras de nomeação:
 
