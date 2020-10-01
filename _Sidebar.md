@@ -1,4 +1,6 @@
 * [HOME](https://github.com/Dirack/vfsa/wiki)
+* [What is VFSA?](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA))
+* [What is non-hyperbolic CRS?](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA))
 * [Release history](https://github.com/Dirack/vfsa/wiki/Release-history)
 * [Contribute](https://github.com/Dirack/vfsa/wiki/Contribute)
 * [Sugestions and bug report](https://github.com/Dirack/vfsa/wiki/Sugestions-and-bug-report)
