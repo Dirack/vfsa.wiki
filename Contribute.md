@@ -1,11 +1,10 @@
 ## How to contribute to this project?
 
-A seguir a descrição detalhada do passo-a-passo para contribuir com este projeto:
+To contribute to this project, please follow the steps below.
 
 ## 1. Create an issue to your request or choose an issue already defined
 
-A forma mais fácil de contribuir com este projeto é através de sugestões de modificações nas issues. 
-Na aba issues você terá a opção de 4 templates de modificações: Feature request (Para solicitar uma nova funcionalidade), Documentation (Para solicitar documentação em arquivos README, exemplos de uso, wikis e outros), Bug report (Para reportar bugs) e Test requests (Para solicitar testes automatizados de alguma funcionalidade).
+The easiest way to contribute to this project is by creating an issue. On the issues page, you will have 4 issues templates options to suggest a contribution: Feature request (To request a new feature), Documentation (to request a documentation update in README, new usage examples, wikis, etc), Bug report (to report bugs), and Test requests (to request tests for a feature).
 
 Escolha um template e preencha a descrição da sua solicitação. Não é necessário apagar os títulos em negrito dos templates de issues. Seja o mais claro possível, e aproveite para descrever bem a sua solicitação, utilize imagens e trechos de código se for preciso.
 
