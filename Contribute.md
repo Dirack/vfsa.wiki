@@ -72,7 +72,7 @@ If you add a new file, it is important to add descriptive headers in the top of 
 # License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
 ```
 
-## 5. Do _Push_ of your contribution to this repository
+## 5. _Push_ your contribution to this repository
 
 After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command:
 
