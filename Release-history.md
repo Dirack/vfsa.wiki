@@ -1,6 +1,6 @@
 ## UNRELEASED - Contribute with the next version
 
-## [v1.1.2](https://github.com/Dirack/vfsa/tree/develop/1.1.2) - 2020-04-27
+## [v1.1.2](https://github.com/Dirack/vfsa/compare/v1.1.1...develop/1.1.2) - 2020-04-27
 
 ### Added
 
@@ -25,9 +25,3 @@
 - Usage example of sfvfsacrsnh and sfnhcrssurf (d56f81b)
 - Add programs sfvfsacrsnh and sfnhcrssurf (4143d34)
 - Added to the [Madasgacar package](https://github.com/ahay/src/tree/master/user/dirack)
-
-## Release list
-
-- [unreleased](https://github.com/Dirack/vfsa/compare/v1.1.1...develop/1.1.2)
-- [1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1)
-- [1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.1.1)
