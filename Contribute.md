@@ -84,11 +84,6 @@ After a push to your forked repository, do a _pull request_ from the correct bra
 
 ## 6. Create a new _Pull Request_ with a clear description of your contribution
 
-O seu Pull Request deve ter uma descrição mais detalhada das modificações e do propósito delas,
-utilize imagens e trechos de código para detalhar a sua contribuição sempre que possível.
+When you click in the "pull request" button you will be redirected to a pull request template, please fill in this template with a clearer and detailed description of your modifications, use images and code snippets if you want. 
 
-Acrescentar exemplos de uso e testes automatizados ao seu Pull Request aumenta a probabilidade de aceitação.
-Não esqueça de documentar estes testes e exemplos em arquivos README e agrupá-los em um diretório
-separado.
-
-Se forem testes automatizados, descreva o resultado esperado, o teste e o critério utilizado para a validação.
+There are some tips to increase the probability of your modifications acceptance:  Add usage examples and automatic unit tests to your contribution. You can also document these examples in a README.md and group that in a separate directory. If they are unit tests, describe expected results and acceptance criteria.
