@@ -2,7 +2,7 @@
 
 [This program is available in Madagascar package! Version 3.0](https://github.com/ahay/src/tree/master/user/dirack)
 
-![Github release](https://img.shields.io/github/v/release/Dirack/vfsa) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Build Status](https://travis-ci.com/Dirack/vfsa.svg?branch=master)](https://travis-ci.com/Dirack/vfsa)
+[![Github release](https://img.shields.io/github/v/release/Dirack/vfsa)](https://github.com/Dirack/vfsa/releases/latest) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Madagascar](https://img.shields.io/badge/Madagascar-v3.0-blue)](https://github.com/ahay/src/tree/master) [![Build Status](https://travis-ci.com/Dirack/vfsa.svg?branch=master)](https://travis-ci.com/Dirack/vfsa)
 
 ![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/images/crs.png)
 
