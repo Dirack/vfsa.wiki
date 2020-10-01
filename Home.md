@@ -24,7 +24,7 @@ the optimized ones.
 
 ### Contribute with the next version
 
-* None.
+* [v1.1.2](https://github.com/Dirack/vfsa/tree/develop/1.1.2).
 
 ### Dependencies
 
