@@ -51,14 +51,7 @@ The interface is based on Dialog now. This commit resolves dependencies
 problems in commit 228cc06
 ```
 
-
-Se a modificação for muito pequena (como o valor de uma variável, ou uma linha de código) o commit poderá ter
-apenas o título da mensagem de commit. Porém, para modificações mais significativas os commits devem ter
-título e mensagens como descrito nos parágrafos anteriores.
-
-Evite comentar o código para explicar a lógica de suas modificações, isto pode ser feito
-nas mensagens de commit mais extensivamente. Se a sua explicação for muito longa (mais de dois parágrafos),
-é melhor dividir as alterações em mais commits com mensagens mais claras e curtas.
+If your modification is small, one variable name, or code line, for example, the commit message can have only the title. Avoid comments in the code to explain your modification, this can be done in the commit message properly. If your explanation is quite long (more than two paragraphs), it is better to split your modification into two commits or more with shorter and clear commit messages.
 
 Utilize nomes de variáveis e funções claros e com contexto, de preferência camelCase para funções
 e caixa alta para nomes de variáveis.
