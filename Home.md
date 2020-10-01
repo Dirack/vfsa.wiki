@@ -2,6 +2,8 @@
 
 [This program is available in Madagascar package! Version 3.0](https://github.com/ahay/src/tree/master/user/dirack)
 
+![Github release](https://img.shields.io/github/v/release/Dirack/vfsa) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Build Status](https://travis-ci.com/Dirack/vfsa.svg?branch=master)](https://travis-ci.com/Dirack/vfsa)
+
 ![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/images/crs.png)
 
 The image above is a schematic representation of a zero offset CRS reflection traveltime surface (in green). This
