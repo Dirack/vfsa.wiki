@@ -4,18 +4,13 @@ To contribute to this project, please follow the steps below.
 
 ## 1. Create an issue to your request or choose an issue already defined
 
-The easiest way to contribute to this project is by creating an issue. On the issues page, you will have 4 issues templates options to suggest a contribution: Feature request (To request a new feature), Documentation (to request a documentation update in README, new usage examples, wikis, etc), Bug report (to report bugs), and Test requests (to request tests for a feature).
-
-Please choose one issue template and. Is not necessary to delete titles in the issues templates. Be clear in your request, and describe what do you really want in detail, use images, and code snippets if needed. 
+The easiest way to contribute to this project is by creating an issue. On the issues page, you will have 4 issues templates options to suggest a contribution: Feature request (To request a new feature), Documentation (to request a documentation update in README, new usage examples, wikis, etc), Bug report (to report bugs), and Test requests (to request tests for a feature). Please choose one issue template and describe what do you really want in detail, use images, and code snippets if needed. Be clear in your request, and is not necessary to delete titles in the issues templates.   
 
 If your contribution is for an issue already defined, please ignore this step.
 
 ## 2. Fork this project in <https://github.com/Dirack/vfsa/fork>
 
-Se você quiser contribuir incorporando as suas próprias alterações a este projeto, faça um fork para a sua conta no github e leia a Licença de uso.
-
-Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
-concorda com os termos dispostos nesta Licença de uso.
+This is an open-source project, distributed bellow the GPL3 License. When you fork it, you automatically agree with the terms and conditions of the GPL3. So, before you push your contributions to this project, fork it, and read the usage license. 
 
 ## 3. Create a _branch_ for your contribution (name it using gitflow).
 
