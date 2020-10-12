@@ -10,7 +10,7 @@
 
 ## RELEASED
 
-## [v1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) (Stable) - 2020-02-24
+## [v1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) (Stable) - 2020-04-09
 
 ### Added
 
