@@ -19,4 +19,4 @@ Our program _sfvfsacrsnh_ uses VFSA global optimization to obtain the CRS parame
 
 * You should also install the vfsa package in your local Madagascar version if it is not already available. So, follow the steps in the [Installation](https://github.com/Dirack/vfsa#installation) section of our README to add the vfsa programs in the current version of your Madagascar package.
 
-* You can also watch this tutorial of ["how to install your programs in your local Madagascar version"](https://youtu.be/3Kkh0KF_4G8) on Youtube (In Portuguese, with English subtitles).
+* You can also watch this tutorial of ["how to install your programs in your local Madagascar version"](https://youtu.be/3Kkh0KF_4G8) on Youtube (In Portuguese).
