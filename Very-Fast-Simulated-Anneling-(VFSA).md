@@ -1,20 +1,10 @@
+## What is Very Fast Simulated Annealing (VFSA)?
 
-## :warning: This page is in maintenance :warning:
-
-![Under maintenance](https://existentialist-addi.000webhostapp.com/maintenance.jpeg)
-
-## :warning: This page is in maintenance :warning:
-
-
-***
-> In optimization problems such as those that occur in geophysical inverse problems, the energy function is defined with the error function 
-> E(m). The error is a function of the possible geophysical models and takes on different configurations or models. We are interested in
-> finding the state (or model) m for which this error is minimum.
-> Simulated Annealing (SA) is implemented using a computer algorithm that mimics the physical annealing process to find the global
-minimum energy state.
-
-Global optimization methods in geophysical inversion
-M. Sen, P.L. Stoffa (1995)
+"In optimization problems such as those that occur in geophysical inverse problems, the energy function is defined with the error function 
+E(m). The error is a function of the possible geophysical models and takes on different configurations or models. We are interested in
+finding the state (or model) m for which this error is minimum.
+Simulated Annealing (SA) is implemented using a computer algorithm that mimics the physical annealing process to find the global
+minimum energy state." ( M. Sen, P.L. Stoffa, Global optimization methods in geophysical inversion, 1995)
 
 
 Utilizamos o semblance (coerência) no algoritmo VFSA como critério de convergência na Equação \ref{eq:3.1} para determinar os parâmetros do SRC $R_N$, $R_{NIP}$ e $\beta_0$. Os dois últimos parâmetros são utilizados também no método ERC.
