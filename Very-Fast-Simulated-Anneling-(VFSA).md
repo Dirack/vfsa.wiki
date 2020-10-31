@@ -4,10 +4,15 @@
 E(m). The error is a function of the possible geophysical models and takes on different configurations or models. We are interested in
 finding the state (or model) m for which this error is minimum.
 Simulated Annealing (SA) is implemented using a computer algorithm that mimics the physical annealing process to find the global
-minimum energy state." ( M. Sen, P.L. Stoffa, Global optimization methods in geophysical inversion, 1995)
+minimum energy state." 
+
+( M. Sen, P.L. Stoffa, Global optimization methods in geophysical inversion, 1995)
+
+We adapt the VFSA algorithm to be used in zero-offset Common Reflection Surface (CRS) parameters optimization. The error function
+E(m) will be the the Semblance function between a CRS traveltime approximation and the seismic data, the model parameters
+m={RN,RNIP,BETA} that produce the best fit are the optimized ones.
 
 
-Utilizamos o semblance (coerência) no algoritmo VFSA como critério de convergência na Equação \ref{eq:3.1} para determinar os parâmetros do SRC $R_N$, $R_{NIP}$ e $\beta_0$. Os dois últimos parâmetros são utilizados também no método ERC.
 
 Utilizando uma aproximação de tempo de trânsito SRC, medimos a coerência entre esta aproximação e os dados no domínio $m, h$, para uma tripla $R_N$, $R_{NIP}$ e $\beta_0$. A coerência será máxima quando o ajuste entre a aproximação de tempo de trânsito e os dados for a melhor possível, os parâmetros do SRC que produzirem o melhor ajuste serão o resultado da otimização.
 
@@ -17,7 +22,7 @@ O semblance é uma medida de coerência baseada na soma da energia de traços ad
 
 O semblance é a energia da soma dos valores dos traços dividida pela soma da energia dos traços. Seu valor máximo é 1 e o mínimo é 0 \cite{seg}. O semblance é medido em uma janela em $m, h$ entre os dados adiquiridos e uma superfície de tempo de trânsito SRC aproximada.
 
-Para adaptar o Algoritmo 1 para o problema da otimização dos parâmetros do SRC, utilizamos a função Semblance como função Energia $E(m_i)$ e os parâmetros do modelo $m_i$ como o vetor de parâmetros $m_i={R_N,R_{NIP},\beta_0}$, escolhemos valores arbitrários para constante de amortecimento $C_0$ e para temperatura inicial $T_0$.
+
 
 Calculamos o Semblance entre uma superfície de tempo de trânsito SRC, por exemplo a superfície de tempo de trânsito SRC não hiperbólica (Equação \ref{eq:2.4}) e os dados modelados em cada iteração. E utilizamos este valor como critério de convergência do algoritmo do VFSA na Equação \ref{eq:3.1}
 
