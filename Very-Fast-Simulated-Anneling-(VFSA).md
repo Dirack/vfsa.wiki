@@ -7,12 +7,31 @@
 
 
 ***
-In optimization problems such as those that occur in geophysical inverse problems, the energy function is defined with the error function E(m). The error is a function of the possible geophysical models and takes on different configurations or models. We are interested in finding the state (or model) m for wich this error is minimum.
-Simmulated Annealling (SA) is implemented using a computer algorithm that mimics the physical annealing process to find the global
+> In optimization problems such as those that occur in geophysical inverse problems, the energy function is defined with the error function 
+> E(m). The error is a function of the possible geophysical models and takes on different configurations or models. We are interested in
+> finding the state (or model) m for which this error is minimum.
+> Simulated Annealing (SA) is implemented using a computer algorithm that mimics the physical annealing process to find the global
 minimum energy state.
 
 Global optimization methods in geophysical inversion
 M. Sen, P.L. Stoffa (1995)
+
+
+Utilizamos o semblance (coerência) no algoritmo VFSA como critério de convergência na Equação \ref{eq:3.1} para determinar os parâmetros do SRC $R_N$, $R_{NIP}$ e $\beta_0$. Os dois últimos parâmetros são utilizados também no método ERC.
+
+Utilizando uma aproximação de tempo de trânsito SRC, medimos a coerência entre esta aproximação e os dados no domínio $m, h$, para uma tripla $R_N$, $R_{NIP}$ e $\beta_0$. A coerência será máxima quando o ajuste entre a aproximação de tempo de trânsito e os dados for a melhor possível, os parâmetros do SRC que produzirem o melhor ajuste serão o resultado da otimização.
+
+O semblance é uma medida de coerência baseada na soma da energia de traços adjacentes, se os traços alinhados são similares, a soma dos traços adjacentes será máxima. A definição matemática de semblance para um grupo de $M$ traços, ao longo de uma janela de $N$ amostras, na posição $x_j$ e no tempo $t_i$, é dada por \cite{seg}:
+
+\begin{equation} \label{eq:3.9} S_{NM}=\frac{ \sum_{i=1}^N [\sum_{j=1}^M x_j(t_i)]}{M \sum_{i=1}^N \sum_{j=1}^Mx^2_{j}} \end{equation}
+
+O semblance é a energia da soma dos valores dos traços dividida pela soma da energia dos traços. Seu valor máximo é 1 e o mínimo é 0 \cite{seg}. O semblance é medido em uma janela em $m, h$ entre os dados adiquiridos e uma superfície de tempo de trânsito SRC aproximada.
+
+Para adaptar o Algoritmo 1 para o problema da otimização dos parâmetros do SRC, utilizamos a função Semblance como função Energia $E(m_i)$ e os parâmetros do modelo $m_i$ como o vetor de parâmetros $m_i={R_N,R_{NIP},\beta_0}$, escolhemos valores arbitrários para constante de amortecimento $C_0$ e para temperatura inicial $T_0$.
+
+Calculamos o Semblance entre uma superfície de tempo de trânsito SRC, por exemplo a superfície de tempo de trânsito SRC não hiperbólica (Equação \ref{eq:2.4}) e os dados modelados em cada iteração. E utilizamos este valor como critério de convergência do algoritmo do VFSA na Equação \ref{eq:3.1}
+
+Isto posto, o problema se torna uma busca do valor máximo da função energia no decorrer das iterações e por conseguinte dos parâmetros $m_i$ que produzem tal valor. Os parâmetros $R_N$, $R_{NIP}$ e $\beta_0$ que melhor ajustam a superfície aproximada aos dados serão os parâmetros ótimos.
 
 \chapter{OTIMIZAÇÃO GLOBAL DOS PARÂMETROS DO SRC DE AFASTAMENTO NULO COM VERY FAST SIMULATED ANEELING}
 \label{cap3:vfsa}
