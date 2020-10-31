@@ -7,6 +7,12 @@
 
 
 ***
+In optimization problems such as those that occur in geophysical inverse problems, the energy function is defined with the error function E(m). The error is a function of the possible geophysical models and takes on different configurations or models. We are interested in finding the state (or model) m for wich this error is minimum.
+Simmulated Annealling (SA) is implemented using a computer algorithm that mimics the physical annealing process to find the global
+minimum energy state.
+
+Global optimization methods in geophysical inversion
+M. Sen, P.L. Stoffa (1995)
 
 \chapter{OTIMIZAÇÃO GLOBAL DOS PARÂMETROS DO SRC DE AFASTAMENTO NULO COM VERY FAST SIMULATED ANEELING}
 \label{cap3:vfsa}
