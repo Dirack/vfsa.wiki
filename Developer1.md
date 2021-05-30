@@ -1,6 +1,6 @@
 # Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)
 
-The program _sfnhcrssurf_, generated with _Mnhcrssurf.c_ source, builds a non-hyperbolic CRS traveltime surface for RN, RNIP and BETA parameters.
+The program **sfnhcrssurf**, generated with **Mnhcrssurf.c** source, builds a non-hyperbolic CRS traveltime surface for RN, RNIP and BETA parameters.
 
 ## RSF input/output files
 
@@ -18,6 +18,30 @@ sf_file par; // RN, RNIP and BETA parameters
 
 The logic of the program is straightforward. It loops through h and m coordinates of the traveltime surface and 
 it calculates the traveltime function for each t(m,h) using the [non-hyperbolic CRS formula](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation). 
+
+```c
+        for (im=0; im < nm; im++){
+
+                for(ih=0;ih<nh;ih++){
+
+                        m = om + (im * dm);
+                        m = m - m0;
+                        h = oh + (ih * dh);
+
+                        a1=(2*sin(BETA))/(v0);
+                        a2=(2*cos(BETA)*cos(BETA)*t0)/(v0*RN);
+                        b2=(2*cos(BETA)*cos(BETA)*t0)/(v0*RNIP);
+                        c1=2*b2+a1*a1-a2;
+
+
+                        Fd=(t0+a1*m)*(t0+a1*m)+a2*m*m;
+                        Fd2=(t0+a1*(m-h))*(t0+a1*(m-h))+a2*(m-h)*(m-h);
+                        Fd1=(t0+a1*(m+h))*(t0+a1*(m+h))+a2*(m+h)*(m+h);                    
+                        t[im][ih]=sqrt((Fd+c1*h*h+sqrt(Fd2*Fd1))*0.5);
+
+                } /* Loop over half-offset */
+        } /* Loop over CMP*/
+```
 
 After the main loop it prepares the axis of the output file "out" (ax, ay and az) and it writes them in the "out" file.
 
