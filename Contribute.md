@@ -4,7 +4,7 @@ To contribute to this project, please follow the steps below.
 
 ## 1. Create an issue to your request or choose an issue already defined
 
-The easiest way to contribute to this project is by creating an issue. On the issues page, you will have 4 issues templates options to suggest a contribution: Feature request (To request a new feature), Documentation (to request a documentation update in README, new usage examples, wikis, etc), Bug report (to report bugs), and Test requests (to request tests for a feature). Please choose one issue template and describe what do you really want in detail, use images, and code snippets if needed. Be clear in your request, and is not necessary to delete titles in the issues templates.   
+The easiest way to contribute to this project is by creating an issue. On the issues page, you will have 3 issues templates options to suggest a contribution: [Feature request (To request a new feature)](https://github.com/Dirack/vfsa/issues/new?assignees=Dirack&labels=enhancement&template=feature_request.md&title=%5BFEA%5D), [Documentation (to request a documentation update in README, new usage examples, wikis, etc)](https://github.com/Dirack/vfsa/issues/new?assignees=Dirack&labels=documentation&template=documentation.md&title=%5BDOC%5D) and [Bug report (to report bugs)](https://github.com/Dirack/vfsa/issues/new?assignees=Dirack&labels=bug&template=bug_report.md&title=%5BBUG%5D). Please choose one issue template and describe what do you really want in detail, use images, and code snippets if needed. Be clear in your request, and is not necessary to delete titles in the issues templates.   
 
 If your contribution is for an issue already defined, please ignore this step.
 
@@ -12,19 +12,31 @@ If your contribution is for an issue already defined, please ignore this step.
 
 This is an open-source project, distributed bellow the GPL3 License. When you fork it, you automatically agree with the terms and conditions of the GPL3. So, before you push your contributions to this project, fork it, and read the usage license. 
 
-## 3. Create a _branch_ for your contribution (name it using gitflow).
+## 3. Branch nomination and merging rules
 
-In your forked version of this project create a new branch. The branch name should be a reference to the issue you created in step 1 in the following way ('ID' means the issue id number):
+### 3.1 Create a _branch_ for your contribution (name it using gitflow).
 
-- For an issue of the type _Feature request_, the branch name should be 'feature/issue/ID' 
-- For an issue of the type _Documentation request_, the branch name should be 'documentation/issue/ID' 
-- For an issue of the type _Test request_, the branch name should be 'test/issue/ID' 
-- For an issue of the type _Bug report_, the branch name should be 'hotfix/issue/ID'
+In your forked version of this project create a new branch. The branch name should be a reference to the issue you created in step 1 in the following way:
 
-The default branch (master) and development branch names follow the rules below:
+- For an issue of the type _Feature request_, the branch name should be **feature/issue/ID**
+- For an issue of the type _Documentation request_, the branch name should be **documentation/issue/ID**
+- For an issue of the type _Bug report_, the branch name should be **hotfix/issue/ID**
 
-- The development branch is opened by the repository's administrator, and its name is 'develop/VERSION' ('VERSION' means the current tag version being developed, example 1.1.0)
-- The default branch is _master_ and only the repository's administrator can modify it
+Where **ID** means the issue id number. Example, following this rule for the issue 22 the names above should be:
+
+- For an issue of the type _Feature request_, the branch name should be **feature/issue/22**
+- For an issue of the type _Documentation request_, the branch name should be **documentation/issue/22**
+- For an issue of the type _Bug report_, the branch name should be **hotfix/issue/22**
+
+The purpose of this nomination is to allow the developer to identify the issue related with the solution implemented in the branch throughout the branch name.
+
+### 3.2 Branch opening and merging rules
+
+The default branch (main or master) and development branch names follow the rules below:
+
+- The development branch is opened by the repository's administrator, and its name is 'develop/VERSION' ('VERSION' means the current tag version being developed, example develop/1.1.0 mean this branch is the development branch of the 1.1.0 version)
+
+- The default branch is _main_ (or master) and only the repository's administrator can modify it
 
 The branch merge follows _gitflow_ rules:
 
