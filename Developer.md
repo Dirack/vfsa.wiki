@@ -10,38 +10,38 @@ MIN, MAX values and APERTURE for each parameter in the following macros.
 * BETA search window:
 
 ```c
-#define Beta_MAX 1
-#define Beta_MIN -1
-#define BETA_APERTURE Beta_MAX-Beta_MIN
+#define Beta_MAX 1 // Beta maximum value
+#define Beta_MIN -1 // Beta minimun value
+#define BETA_APERTURE Beta_MAX-Beta_MIN 
 ```
 
 * RNIP search window:
 
 ```c
-#define Rnip_MAX 4
-#define Rnip_MIN 0
+#define Rnip_MAX 4 // RNIP maximum value
+#define Rnip_MIN 0 // RNIP minimum value
 #define RNIP_APERTURE Rnip_MAX-Rnip_MIN
 ```
 
 * RN search window:
 
 ```c
-#define Rn_MAX 5
-#define Rn_MIN 0
+#define Rn_MAX 5 // RN maximum value
+#define Rn_MIN 0 // RN minimum value
 #define RN_APERTURE Rn_MAX-Rn_MIN
 ```
 
 The stacking window (number of samples to stack) in h and m is defined with the following macros:
 
 ```c
-#define hMAX 50
-#define mMAX 50
+#define hMAX 50 // Max of samples to stack in half-offset
+#define mMAX 50 // Max of samples to stack in CMP
 ```
 
 And the number of iterations in VFSA algorithm is defined in ITMAX macro:
 
 ```c
-#define ITMAX 3000
+#define ITMAX 3000 // Maximum number of iterations in VFSA
 ```
 
 ## Signal function
@@ -67,27 +67,57 @@ float getRandomNumberBetween0and1();
 - **getVfsaIterationTemperature** returns a temperature value for each VFSA iteration. VFSA is based on a cooling schedule of a solid in a heat bath, this function simulates the temperature of each state during the annealing.
 
 ```c
-float getVfsaIterationTemperature(int iteration,float dampingFactor,float inicialTemperature);
+float getVfsaIterationTemperature(      int iteration /* Number of the current iteration */,
+                                        float dampingFactor /* C0, the VFSA damping factor */,
+                                        float initialTemperature /* T0, the VFSA Initial temperature */);
 /*< Temperature function for VFSA algorithm >*/
 ```
 
 - **disturbParameters** disturbs the parameter vector of the previous VFSA iteration for a given temperature.
 
 ```c
-void disturbParameters(float temperature, float* disturbedParameter, float* parameter);
-/*< Disturb parameters of the previous iteration >*/
+void disturbParameters(  float temperature /* Temperature of the current iteration */,
+                         float* disturbedParameter /* disturbed parameters vector */,
+                         float* parameter /* parameters vector */);
+/*< Disturb parameters from the previous VFSA iteration
+
+Note: It receives a parameter vector and distubs it accordingly to 
+VFSA algorithm disturb parameters step.
+ >*/
 ```
 
 - **nonHyperbolicCRSapp** calculate the non-hyperbolic CRS traveltime surface.
 
 ```c
-void nonHyperbolicCRSapp(float t[2*mMAX+1][hMAX], float m0, float dm, float om, float dh, float oh, float t0, float v0, float RN, float RNIP, float BETA);
-/*< Non hyperbolic CRS approximation (FOMEL; KAZINNIK, 2013) >*/
+void nonHyperbolicCRSapp(       float t[2*mMAX+1][hMAX] /* non-hyperbolic CRS traveltime surface */,
+                                float m0 /* Central CMP of the approximation */,
+                                float dm, /* CMP sampling */
+                                float om /* CMP axis origin */,
+                                float dh /* half-offset sampling */,
+                                float oh /* half-offset axis origin */,
+                                float t0 /* Normal ray traveltime */,
+                                float v0 /* Near surface velocity */,
+                                float RN /* RN, CRS parameter */,
+                                float RNIP /* RNIP, CRS parameter */,
+                                float BETA /* BETA, CRS parameter */);
+/*< Returns the Non hyperbolic CRS approximation surface (FOMEL; KAZINNIK, 2013) >*/
 ```
 
 - **semblance** calculate semblance between the non-hyperbolic CRS surface and the reflection data.
 
 ```c
-float semblance(float m0, float dm, float om, float oh, float dh, float dt, int nt,float t0, float v0,float RN, float RNIP, float BETA, float*** t);
-/*< Semblance: Non Hyperbolic CRS approximation with data >*/
+float semblance(float m0 /* Central CMP of the approximation */,
+                float dm /* CMP sampling */,
+                float om /* CMP axis origin */,
+                float oh /* half-offset axis origin */,
+                float dh /* half-offset axis sampling */,
+                float dt /* time sampling */,
+                int nt /* number of time samples */,
+                float t0 /* Normal ray traveltime */,
+                float v0 /* Near surface velocity */,
+                float RN /* RN, CRS parameter */,
+                float RNIP /* RNIP, CRS parameter */,
+                float BETA /* BETA, CRS parameter */,
+                float*** t /* reflection data cube A(m,h,t) */);
+/*< Calculate semblance between the Non Hyperbolic CRS approximation surface and reflection data >*/
 ```
