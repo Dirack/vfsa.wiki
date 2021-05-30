@@ -44,6 +44,8 @@ And the number of iterations in VFSA algorithm is defined in ITMAX macro:
 #define ITMAX 3000 // Maximum number of iterations in VFSA
 ```
 
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
+
 ## Signal function
 
 The signal function is also defined using pre-processor macros to avoid function calls.
@@ -54,6 +56,8 @@ positive number or zero, and -1 otherwise.
 #define signal(s) ((s<0)?(-1.):(1.))
 /*< Signal function >*/
 ```
+
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
 
 ## Other functions
 
@@ -121,3 +125,5 @@ float semblance(float m0 /* Central CMP of the approximation */,
                 float*** t /* reflection data cube A(m,h,t) */);
 /*< Calculate semblance between the Non Hyperbolic CRS approximation surface and reflection data >*/
 ```
+
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
