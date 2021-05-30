@@ -33,10 +33,10 @@ The b2 parameter is:
 
 ![b2](https://github.com/Dirack/vfsa/blob/master/images/b2.png)
 
-The KN and KNIP parameters are the inverses of RN and RNIP parameters, respectively. 
+The KN and KNIP parameters are the inverses 1/RN and 1/RNIP, respectively. 
 
 ## References
 
 For more information about the non-hyperbolic CRS, please refer to the paper:
 
-- **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013** Available in [Madagascar reproducible documents: Non-hyperbolic common reflection surface](http://www.reproducibility.org/RSF/book/tccs/crs/paper_html/)
+- **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013** available in [Madagascar reproducible documents: Non-hyperbolic common reflection surface](http://www.reproducibility.org/RSF/book/tccs/crs/paper_html/)
