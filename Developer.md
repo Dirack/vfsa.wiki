@@ -41,7 +41,7 @@ The stacking window (number of samples to stack) in h and m is defined with the 
 And the number of iterations in VFSA algorithm is defined in ITMAX macro:
 
 ```c
-#define ITMAX 3000 // Maximum number of iterations in VFSA
+#define ITMAX 5000 // Maximum number of iterations in VFSA
 ```
 
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
