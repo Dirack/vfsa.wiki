@@ -37,4 +37,50 @@ that mimics the physical annealing process to find the global
 minimum energy state." (Sen and Stoffa, 1995)
 ```
 
+## VFSA algorithm
+
+```
+Algorithm: O pseudo-código do algoritmo Very Fast Simulated Annealing (VFSA).
+
+Input: Arbitrary initial value of parameters vector m in a search window. Initial temperature T0.
+Output: Optimized parameters mi.
+repita
+Obtenha a temperatura Tq desta iteração q para M parâmetros:
+Tq = T0 * exp(−C0 * qM −
+1 );
+repita
+Obtenha um número aleatório ui ∈ U [0, 1];
+Obtenha a perturbação do parâmetro yi = sgn(ui − 12 )Ti ′ [(1 + Ti ′)2ui −1 − 1];
+Perturbe o parâmetro dentro da janela de busca:
+mnew = mold + yi (mmax − mmin );
+mmin <= mnew ≤ mmax;
+até atualizar todos os parâmetros do modelo mi = 1, ..., M ;
+Com os novos parâmetros do modelo (mnew ), calcule o delta da função Energia:
+ΔE = E(mnew ) − E(m0);
+se E(mnew ) > E(m0) então
+Guarde os parâmetros atuais (mnew );
+fim
+Para atualizar utilize o critério probabilístico de aceitação (critério de
+Metropolis):
+P = exp( −ΔE
+ );
+T
+se ΔE ≤ 0 então
+Atualize:
+m0 = mnew ;
+E(m0 ) = E(mnew );
+fim
+se ΔE > 0 então
+Escreva um numero aleatório r = U [0, 1];
+se P > 0 então
+Atualize:
+m0 = mnew ;
+E(m0 ) = E(mnew );
+fim
+fim
+até arrefecer a temperatura T0 em q iterações;
+
+
+```
+
 For more details, please refer to the the book **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
