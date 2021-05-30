@@ -1,4 +1,4 @@
-# Welcome to the vfsa wiki!
+# Very Fast Simulated Annealing global optimization of zero offset CRS parameters (VFSA)
 
 [This program is available in the Madagascar package! Version 3.0](https://github.com/ahay/src/tree/master/user/dirack)
 
