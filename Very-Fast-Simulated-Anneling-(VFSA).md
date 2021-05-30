@@ -44,22 +44,22 @@ ALGORITHM: A pseudo code of the Very Fast Simulated Annealing (VFSA) algorithm.
 
 INPUT: Arbitrary initial value of parameters vector m=m0 in a search window. Initial temperature T0.
 OUTPUT: Optimized parameters opt={m1,m2,...,mi,...,mN}.
-LOOP
+LOOP {Annealing of the temperature T0 em q iterations}
 | {Obtain temperature Tq of the q iteration for M parameters}
-| Tq = T0 * exp(−C0 * q^(M −1) );
-| LOOP
+| Tq = T0 * exp(−C0 * q^(M −1));
+| LOOP {Update each model parameter mi = 1, ..., M}
 | | {Obtain a random number ui}
 | | ui ∈ U [0, 1]
 | | {Obtain parameter pertubation yi}
 | | yi = sgn(ui − 12 )Ti ′ [(1 + Ti ′)2ui −1 − 1];
 | | {Distub parameter inside the search window}
-| | mnew = mold + yi (mmax − mmin );
+| | mnew = mold + yi (mmax − mmin);
 | | mmin <= mnew ≤ mmax;
-| END LOOP {Update each model parameter mi = 1, ..., M}
-| {Calculate energy function for new parameters (mnew )}
-| ΔE = E(mnew ) − E(m0);
-| IF E(mnew ) > E(m0) THEN
-| | {Keep current parameters (mnew )}
+| END LOOP
+| {Calculate energy function for new parameters (mnew)}
+| ΔE = E(mnew) − E(m0);
+| IF E(mnew) > E(m0) THEN
+| | {Keep current parameters (mnew)}
 | | opt = mnew
 | END IF
 | {Update parameters using using Metropolis criteria}
@@ -67,18 +67,23 @@ LOOP
 | IF ΔE ≤ 0 THEN
 | | {Update parameters}
 | | m0 = mnew ;
-| | E(m0 ) = E(mnew );
+| | E(m0) = E(mnew);
 | END IF
 | IF ΔE > 0 THEN
-| | {Escreva um numero aleatório}
+| | {Write a random number}
 | | r = U [0, 1];
 | | IF P > r THEN
-| | | {Update}
-| | | m0 = mnew ;
-| | | E(m0 ) = E(mnew );
+| | | {Update parameters}
+| | | m0 = mnew;
+| | | E(m0) = E(mnew);
 | | END IF
 | END IF
-END LOOP {Annealing of the temperature T0 em q iterations}
+END LOOP
 ```
+
+The input parameters T0 (initial temperature) and C0 (damping factor) are control parameters to tune the algorithm
+for specific problems, and they are chosen arbitrarily. The mmin and mmax are values to define the parameters search window
+and they should be specified for each model parameter.
+
 
 For more details, please refer to the the book **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
