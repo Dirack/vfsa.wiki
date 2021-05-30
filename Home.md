@@ -17,28 +17,28 @@ The vfsa programs are designed for the Madagascar seismic processing package. In
 
 If you have any doubt about how to add new programs to your Madagascar installation, you can refer to the official documentation in [Adding new programs to Madagascar](http://www.ahay.org/wiki/Adding_new_programs_to_Madagascar), follow this video [tutorial on YouTube (Portuguese, English subtitles)](https://youtu.be/3Kkh0KF_4G8) or follow the steps bellow to install the vfsa:
 
-* Usually, Madagascar keeps the path of the source files of your Madagascar local version in the $RSFSRC environment variable. You can show that on a bash terminal using 'echo' command:
+Usually, Madagascar keeps the path of the source files of your Madagascar local version in the $RSFSRC environment variable. You can show that on a bash terminal using 'echo' command:
 
 ```sh
-~$ echo "$RSFSRC"
+echo "$RSFSRC"
 ```
 
 And Madagascar will install binary executable files on your $RSFROOT directory. You can show that environment variable with 'echo' too:
 
 ```sh
-~$ echo "$RSFROOT"
+echo "$RSFROOT"
 ```
 
 Madagascar stores user programs in $RSFSRC/user directory. So, you can create a new directory on $RSFSRC/user or put vfsa repository inside $RSFSRC/user. In vfsa repository, such as every user's repository in Madagascar, we have a compilation SConstruct that compile the C programs of this package. Run 'scons' on your $RSFSRC/user/vfsa repository to compile it:
 
 ```sh
-~$ scons
+scons
 ```
 
 And run 'scons install' in the top directory of your local Madagascar installation (the directory path in your $RSFSRC variable):
 
 ```
-~$ sudo scons install
+sudo scons install
 ```
 
 If you call a Madagascar program on command line without parameters, it will exhibit the program help. So, use the following commands to check vfsa installation:
