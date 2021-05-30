@@ -1,4 +1,4 @@
-<img src="https://github.com/Dirack/vfsa/blob/master/images/tux.gif" width="200">
+<img src="https://github.com/Dirack/vfsa/blob/master/res/tux.gif" width="200">
 
 ## Sponsor this project
 
