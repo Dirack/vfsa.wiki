@@ -6,6 +6,10 @@ The image above is a schematic representation of a zero offset Common Reflection
 
 The Very Fast Simulated Annealing (VFSA) algorithm optimizes the global search of these CRS parameters. It uses the semblance between a CRS approximation surface and the reflection surface in the seismic data as a convergence criterion. The main assumption of this algorithm is that the CRS parameters that produce the best fit between these surfaces will be the optimized ones.
 
+In the image bellow we have the semblance between an approximation surface and a reflection seismic data in function of (RN, RNIP and BETA) parameters. The values in red are the major values of the semblance function (it varies from 0 to 1). We can see a red region with the best semblance values for a set of the parameters. The purpose of the VFSA algorithm is to find these region precisely and faster ("faster" mean as quick as possible with less computational effort).
+
+![VFSA convergence](https://raw.githubusercontent.com/Dirack/vfsa/master/images/parametersCube.png)
+
 ## VFSA adaptation for geophysical problems
 
 We adapt the VFSA algorithm to be used in zero-offset Common Reflection Surface (CRS) parameters optimization. The error function
