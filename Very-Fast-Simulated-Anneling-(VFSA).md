@@ -40,43 +40,44 @@ minimum energy state." (Sen and Stoffa, 1995)
 ## VFSA algorithm
 
 ```
-Algorithm: O pseudo-código do algoritmo Very Fast Simulated Annealing (VFSA).
+ALGORITHM: A pseudo code of the Very Fast Simulated Annealing (VFSA) algorithm.
 
-INPUT: Arbitrary initial value of parameters vector m in a search window. Initial temperature T0.
+INPUT: Arbitrary initial value of parameters vector m=m0 in a search window. Initial temperature T0.
 OUTPUT: Optimized parameters mi.
 LOOP
-| Obtain temperature Tq of the q iteration for M parameters:
+| {Obtain temperature Tq of the q iteration for M parameters}
 | Tq = T0 * exp(−C0 * q^(M −1) );
-| repita
-| Obtenha um número aleatório ui ∈ U [0, 1];
-| Obtenha a perturbação do parâmetro yi = sgn(ui − 12 )Ti ′ [(1 + Ti ′)2ui −1 − 1];
-| Perturbe o parâmetro dentro da janela de busca:
-| mnew = mold + yi (mmax − mmin );
-| mmin <= mnew ≤ mmax;
-| até atualizar todos os parâmetros do modelo mi = 1, ..., M ;
-| Com os novos parâmetros do modelo (mnew ), calcule o delta da função Energia:
+| LOOP
+| | {Obtain a random number ui}
+| | ui ∈ U [0, 1]
+| | {Obtain parameter pertubation yi}
+| | yi = sgn(ui − 12 )Ti ′ [(1 + Ti ′)2ui −1 − 1];
+| | {Distub parameter inside the search window}
+| | mnew = mold + yi (mmax − mmin );
+| | mmin <= mnew ≤ mmax;
+| END LOOP {Update each model parameter mi = 1, ..., M}
+| {Calculate energy function for new parameters (mnew )}
 | ΔE = E(mnew ) − E(m0);
-| se E(mnew ) > E(m0) então
-| Guarde os parâmetros atuais (mnew );
-| fim
-| Para atualizar utilize o critério probabilístico de aceitação (critério de
-Metropolis):
-P = exp( −ΔE
- );
-T
-se ΔE ≤ 0 então
-Atualize:
-m0 = mnew ;
-E(m0 ) = E(mnew );
-fim
-se ΔE > 0 então
-Escreva um numero aleatório r = U [0, 1];
-se P > 0 então
-Atualize:
-m0 = mnew ;
-E(m0 ) = E(mnew );
-fim
-| fim
+| IF E(mnew ) > E(m0) THEN
+| | {Keep current parameters (mnew )}
+| | opt = mnew
+| END IF
+| {Update parameters using using Metropolis criteria}
+| P = exp(−ΔE/T)
+| IF ΔE ≤ 0 THEN
+| | {Update parameters}
+| | m0 = mnew ;
+| | E(m0 ) = E(mnew );
+| END IF
+| IF ΔE > 0 THEN
+| | {Escreva um numero aleatório}
+| | r = U [0, 1];
+| | IF P > r THEN
+| | | {Update}
+| | | m0 = mnew ;
+| | | E(m0 ) = E(mnew );
+| | END IF
+| END IF
 END LOOP {Annealing of the temperature T0 em q iterations}
 ```
 
