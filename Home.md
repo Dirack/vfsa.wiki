@@ -10,7 +10,7 @@ The program **sfvfsacrsnh** uses VFSA global optimization to obtain the CRS para
 
 If you need more details about VFSA and non-hyperbolic CRS, please read ["what is VFSA?"](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA)) and ["What is non-hyperbolic CRS?"](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS) sections of this wiki.
 
-## Install dependencies
+# Install dependencies
 
 The vfsa programs are designed for the Madagascar seismic processing package. In order to use them, you should install the actual
 [Madagascar stable version](http://www.ahay.org/wiki/Installation) in your computer and you should also install the vfsa package in your local version of Madagascar if it is not already available.
@@ -39,4 +39,51 @@ And run 'scons install' in the top directory of your local Madagascar installati
 
 ```
 ~$ sudo scons install
+```
+
+If you call a Madagascar program on command line without parameters, it will exhibit the program help. So, use the following commands to check vfsa installation:
+
+```sh
+sfvfsacrsnh
+```
+
+The following output is expected:
+
+```
+NAME
+        sfvfsacrsnh
+DESCRIPTION
+        Version 1.0 - Zero offset CRS ter inversion (RN, RNIP, BETA) with Very Fast Simulated Aneeling (VFSA) Gl
+obal Optimization
+SYNOPSIS
+        sfvfsacrsnh < in.rsf > out.rsf om0=0.0 dm0=0.1 nm0=1 v0=1.5 ot0=0.0 dt0=0.1 nt0=1 c0=0.5 temp0=10 repeat
+=1 verb=0
+COMMENTS
+        
+        This program the Non-Hyperbolic CRS approximation to fit data cube and get the ters (Fomel, 2013).
+        
+        Programer: Rodolfo A. C. Neves (Dirack) 19/09/2019
+        
+        Email:  rodolfo_profissional@hotmail.com
+        
+        License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
+        
+        
+PARAMETERS
+        float   c0=0.5  damping factor of VFSA 
+        float   dm0=0.1         central CMP's sampling (Km) 
+        float   dt0=0.1         t0's sampling (s) 
+        int     nm0=1   central CMP's number of samples (Km) 
+        int     nt0=1   Number of t0's sampling (s) 
+        float   om0=0.0         central CMP's origin  (Km) 
+        float   ot0=0.0         t0's origin (s) 
+        int     repeat=1        How many times to perform VFSA global optimization 
+        float   temp0=10        inicial VFSA temperature 
+        float   v0=1.5  Near surface velocity (Km/s) 
+        bool    verb=0 [y/n]    1: active mode; 0: quiet mode
+SOURCE
+        user/vfsa/Mvfsacrsnh.c
+VERSION
+        3.0
+(END)
 ```
