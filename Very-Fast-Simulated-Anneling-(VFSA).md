@@ -43,7 +43,7 @@ minimum energy state." (Sen and Stoffa, 1995)
 ALGORITHM: A pseudo code of the Very Fast Simulated Annealing (VFSA) algorithm.
 
 INPUT: Arbitrary initial value of parameters vector m=m0 in a search window. Initial temperature T0.
-OUTPUT: Optimized parameters mi.
+OUTPUT: Optimized parameters opt={m1,m2,...,mi,...,mN}.
 LOOP
 | {Obtain temperature Tq of the q iteration for M parameters}
 | Tq = T0 * exp(−C0 * q^(M −1) );
