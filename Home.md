@@ -6,6 +6,8 @@
 
 The Very Fast Simulated Annealing (VFSA) algorithm optimizes the global search of the CRS parameters (RNIP, RN and BETA) throughout fitting the reflection data with the non-hiperbolic common reflection surface (CRS) approximation surface. The algorithm uses the semblance between the CRS approximation surface and the reflection surface in the seismic data as a convergence criterion. The main assumption of this algorithm is that the CRS parameters, RN, RNIP, and BETA that produce the best fit between these surfaces will be the optimized ones.
 
+The program _sfvfsacrsnh_ uses VFSA global optimization to obtain the CRS parameters. This program uses the non-hyperbolic CRS traveltime approximation in the process to fit the data. After CRS parameters inversion, _sfnhcrssurf_ program can be used to build the non-hyperbolic CRS surface that best fits the data for RN, RNIP, and BETA given.
+
 ### Dependencies
 
 * The vfsa programs are designed for the Madagascar seismic processing package. In order to use them, you should install the actual
