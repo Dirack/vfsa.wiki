@@ -2,13 +2,23 @@
 
 ## [v1.1.2](https://github.com/Dirack/vfsa/compare/v1.1.1...develop/1.1.2) - 2020-04-27
 
+
+
+## RELEASED
+
+## [v2.0.0](https://github.com/Dirack/vfsa/releases/tag/v2.0) (Beta) - 2021-01-25
+
+## CHANGED
+   - Optimized algorithm using opemmp
+   - New usage example: fullParametersOptimization
+   - It does the experiment for a set of (t0,m0) pairs
+   - Generate a new output: parameters cube for (t0,m0) pairs
+
 ### Added
 
 - This changelog file.
 - Badges from shields.io of the Madagascar version and of this package release version [73693ed](https://github.com/Dirack/vfsa/commit/73693ed)
-- Reproducible paper explaining Kirchoff modeling Resolve [#13](https://github.com/Dirack/vfsa/issues/13) [a27f1b0](https://github.com/Dirack/vfsa/commit/a27f1b0)
-
-## RELEASED
+- Reproducible paper explaining Kirchhoff modeling Resolve [#13](https://github.com/Dirack/vfsa/issues/13) [a27f1b0](https://github.com/Dirack/vfsa/commit/a27f1b0)
 
 ## [v1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) (Stable) - 2020-04-09
 
