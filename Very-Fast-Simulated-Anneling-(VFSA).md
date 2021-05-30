@@ -90,4 +90,4 @@ and they should be specified for each model parameter.
 For more details, please refer to:
 
 - **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
-- **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013**
+- **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013** available in [Madagascar reproducible documents: Non-hyperbolic common reflection surface](http://www.reproducibility.org/RSF/book/tccs/crs/paper_html/)
