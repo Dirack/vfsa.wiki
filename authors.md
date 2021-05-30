@@ -1,5 +1,4 @@
-Produced by Rodolfo A. C. Neves (Dirack),
-participant of Geophysical Applied Programming Group (GPGEOF).
+Produced by Rodolfo A. C. Neves (Dirack), Phd's Student with emphasis in Modelling and Inversion of Geophysical Data at Federal University of Pará (UFPA) (2017-2022), Master's degree in Geopghysics (2017-2022), Bachelor's degree in Geophysics (2015-2017), participant of [Geophysical Applied Programming Group (GPGEOF)](https://github.com/gpgeof).
 
 Contact:
 
