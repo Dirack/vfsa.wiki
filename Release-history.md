@@ -1,14 +1,12 @@
 ## UNRELEASED - Contribute with the next version
 
-## [v1.1.2](https://github.com/Dirack/vfsa/compare/v1.1.1...develop/1.1.2) - 2020-04-27
-
-
+## [v2.0.1](https://github.com/Dirack/vfsa/compare/v2.0.0...develop/2.0.1) - 2021-01-25
 
 ## RELEASED
 
 ## [v2.0.0](https://github.com/Dirack/vfsa/releases/tag/v2.0) (Beta) - 2021-01-25
 
-## CHANGED
+### CHANGED
    - Optimized algorithm using opemmp
    - New usage example: fullParametersOptimization
    - It does the experiment for a set of (t0,m0) pairs
