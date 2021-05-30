@@ -87,6 +87,7 @@ and they should be specified for each model parameter.
 
 ## References
 
-- For more details, please refer to:
-  - **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
-  - **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013**
+For more details, please refer to:
+
+- **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
+- **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013**
