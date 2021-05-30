@@ -5,6 +5,30 @@ This approximation is a stacking surface t(h,m) in half-offset h and Common Mid 
 The non-hyperbolic CRS is also a time function of zero-offset CRS parameters RN, RNIP and BETA and it can be used in VFSA global optimization
 by measuring the fitness between this traveltime surface and the reflection seimic data.
 
+The Non-hyperbolic CRS traveltime approximation is shown bellow:
+
+![non-hyperbolic crs](https://github.com/Dirack/vfsa/blob/master/images/ncrs.png)
+
+Where h is the half-offset and d is the central CMP m0 of the approximation and a CMP m in the m0 neighborhood.
+
+Function F is given by:
+
+![function F](https://github.com/Dirack/vfsa/blob/master/images/fd.png)
+
+The a1 parameters is:
+
+![a1](https://github.com/Dirack/vfsa/blob/master/images/as.png)
+
+The a2 parameter is:
+
+![a2](https://github.com/Dirack/vfsa/blob/master/images/a2.png)
+
+The b2 parameter is:
+
+![b2](https://github.com/Dirack/vfsa/blob/master/images/b2.png)
+
+The KN and KNIP parameters are the inverses of RN and RNIP parameters, respectively. 
+
 ## References
 
 For more information about the non-hyperbolic CRS, please refer to the paper [Non-hyperbolic common reflection surface, Fomel and Kazinnik (2013)](http://www.reproducibility.org/RSF/book/tccs/crs/paper_html/)
