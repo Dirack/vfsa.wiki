@@ -1,8 +1,6 @@
-* vfsacrsnh_lib.h (The vfsacrsnh library)
-  * [Macro definition]()
-* [Compiling](#compiling)
+# vfsacrsnh_lib.h (The vfsacrsnh library)
 
-# Macro definition
+## Macro definition
 
 The vfsa uses macro definition to establish the parameters search window for RN, RNIP and BETA. These windows are defined with
 MIN, MAX values and APERTURE for each parameter in the following macros:
