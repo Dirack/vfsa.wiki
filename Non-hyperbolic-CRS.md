@@ -37,4 +37,6 @@ The KN and KNIP parameters are the inverses of RN and RNIP parameters, respectiv
 
 ## References
 
-For more information about the non-hyperbolic CRS, please refer to the paper [Non-hyperbolic common reflection surface, Fomel and Kazinnik (2013)](http://www.reproducibility.org/RSF/book/tccs/crs/paper_html/)
+For more information about the non-hyperbolic CRS, please refer to the paper:
+
+- **Non-hyperbolic common reflection surface, S. Fomel, R. Kazinnik, 2013** Available in [Madagascar reproducible documents: Non-hyperbolic common reflection surface](http://www.reproducibility.org/RSF/book/tccs/crs/paper_html/)
