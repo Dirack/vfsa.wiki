@@ -1,5 +1,9 @@
 <img src="https://github.com/Dirack/vfsa/blob/master/images/tux.gif" width="200">
 
+## Sponsor this project
+
+- [Sponsorship](https://apoia.se/gpgeof)
+
 ## Follow me:
 - [Linkedin](https://www.linkedin.com/in/rodolfodirack)
 - [Facebook](https://www.facebook.com/rodolfo.neves.925)
