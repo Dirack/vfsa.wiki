@@ -85,5 +85,7 @@ The input parameters T0 (initial temperature) and C0 (damping factor) are contro
 for specific problems, and they are chosen arbitrarily. The mmin and mmax are values to define the parameters search window
 and they should be specified for each model parameter.
 
+## References
 
-For more details, please refer to the the book **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
+- For more details, please refer to:
+  - **Global optimization methods in geophysical inversion, M. Sen, P.L. Stoffa,  1995**.
