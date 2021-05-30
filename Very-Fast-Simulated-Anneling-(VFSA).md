@@ -15,8 +15,10 @@ In the image bellow we have the semblance between an approximation surface and a
 The concept of Simulated Annealing (SA) methods is to find the optimal (minimum or maximum) of an energy function E(m) for a set of model parameters values m. These algorithms simulate a physical system that slowly evolves to a state (each configuration of the particles) of minimum energy. The description of the annealing process (Sen and Stoffa, 1995):
 
 ```
-A physical annealing process occurs when a solid in a heat bath is initially heated by increasing the temperature such that all the particles
-are distributed randomly in a liquid phase. This is followed by slow cooling such that all the particles arrange themselves in the low energy
+A physical annealing process occurs when a solid in a heat bath is initially
+heated by increasing the temperature such that all the particles
+are distributed randomly in a liquid phase. This is followed by
+slow cooling such that all the particles arrange themselves in the low energy
 ground state where crystallization occurs.
 ```
 
