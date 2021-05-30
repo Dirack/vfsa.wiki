@@ -18,3 +18,18 @@ sf_file par; // RN, RNIP and BETA parameters
 
 The logic of the program is straightforward. It loops through h and m coordinates of the traveltime surface and 
 it calculates the traveltime function for each t(m,h) using the [non-hyperbolic CRS formula](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation). 
+
+After the main loop it prepares the axis of the output file "out" (ax, ay and az) and it writes them in the "out" file.
+
+```c
+/* axis = sf_maxa(n,o,d)*/
+ax = sf_maxa(nh, oh, dh);
+ay = sf_maxa(nm, om, dm);
+az = sf_maxa(1, 0, 1);
+
+/* sf_oaxa(file, axis, axis index) */
+sf_oaxa(out,ax,1);
+sf_oaxa(out,ay,2);
+sf_oaxa(out,az,3);
+sf_floatwrite(t[0],nh*nm,out);
+```
