@@ -10,7 +10,7 @@
     - [Other functions](https://github.com/Dirack/vfsa/wiki/Developer#other-functions)
   - vfsacrsnh_lib.c (vfsacrsnh functions implementation)
   - Mvfsacrsnh.c (vfsa main program)
-  - Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)
+  - [Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)](https://github.com/Dirack/vfsa/wiki/Developer1)
 * [Suggestions and bug report](https://github.com/Dirack/vfsa/wiki/Sugestions-and-bug-report)
 * [Authors and Disclaimer](https://github.com/Dirack/vfsa/wiki/authors)
 * [See also](https://github.com/Dirack/vfsa/wiki/see-also)
