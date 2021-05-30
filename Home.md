@@ -8,7 +8,9 @@ The Very Fast Simulated Annealing (VFSA) algorithm optimizes the global search o
 
 The program **sfvfsacrsnh** uses VFSA global optimization to obtain the CRS parameters. This program uses the non-hyperbolic CRS traveltime approximation in the process to fit the data. After CRS parameters inversion, **sfnhcrssurf** program can be used to build the non-hyperbolic CRS surface that best fits the data for RN, RNIP, and BETA given.
 
-### Dependencies
+If you need more details about VFSA, please read ["what is VFSA?"](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA)) section of this wiki.
+
+## Dependencies
 
 The vfsa programs are designed for the Madagascar seismic processing package. In order to use them, you should install the actual
 [Madagascar stable version](http://www.ahay.org/wiki/Installation) in your computer and you should also install the vfsa package in your local version of Madagascar if it is not already available.
