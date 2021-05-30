@@ -1,6 +1,6 @@
 ## What is Very Fast Simulated Annealing (VFSA)?
 
-![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/images/crs.png)
+![schematic representation of a Zero offset CRS surface](https://github.com/Dirack/vfsa/blob/master/res/crs.png)
 
 The image above is a schematic representation of a zero offset Common Reflection Surface (CRS) (in green). This is a traveltime approximation used to approximate the reflection data (in blue) in the neighborhood of a central Common Mid Point (CMP) P0. This approximation surface is determined by 3 parameters (RN, RNIP, and BETA) associated with a normal ray (in red) and with a CMP location in the acquisition surface (P0 point).
 
@@ -8,7 +8,7 @@ The Very Fast Simulated Annealing (VFSA) algorithm optimizes the global search o
 
 In the image bellow we have the semblance between an approximation surface and a reflection seismic data in function of RN, RNIP and BETA parameters. The values in red are the major values of the semblance function (it varies from 0 to 1). We can see a red region with the best semblance values for a set of the parameters. The purpose of the VFSA algorithm is to find these region precisely and faster ("faster" mean as quick as possible with less computational effort).
 
-![VFSA convergence](https://raw.githubusercontent.com/Dirack/vfsa/master/images/parametersCube.png)
+![VFSA convergence](https://raw.githubusercontent.com/Dirack/vfsa/master/res/parametersCube.png)
 
 ## VFSA adaptation for geophysical problems
 
