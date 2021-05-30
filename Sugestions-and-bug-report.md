@@ -8,7 +8,11 @@ When reporting a bug please explain in which situation it was found, to allow th
 
 When proposing a suggestion is also important to maintain the same level of clarity about which goal you are trying to achieve with this (new feature, code enhancement, etc), the program version which this suggestion applies, and evaluate if this suggestion was not satisfied or proposed in a previous version.
 
-## Example of a new "feature request"
+## Examples of issues templates available
+
+There are standard issues in this repository to make suggestions and to report bugs. Please follow the examples bellow accordingly to your request:
+
+### Example of a new "feature request"
 
 The feature requests are the way you can ask for a new feature to be build by the maintainer or other developer (including you). First, fill in the title of your feature request, starting with the label [FEA], and fill in the form. When finished, your feature request should look like that example bellow:
 
@@ -36,7 +40,7 @@ Here I add any other context or screenshots about the feature request...
 
 ***
 
-## Example of a new "documentation request"
+### Example of a new "documentation request"
 
 The documentation request is the way you ask for a new documentation document or to ask for a documentation correction. First, fill in the title of your documentation request, starting with the label [DOC], and fill in the form. When finished, your feature request should look like that example bellow:
 
@@ -61,9 +65,9 @@ The version of the package I am asking for documentation...
 
 ***
 
-## Example of a new "bug report"
+### Example of a new "bug report"
 
-The bug report is the way you report bugs of the software available in this repository. First, fill in the title of your documentation request, starting with the label [BUG], and fill in the form. When finished, your bug report should look like that example bellow:
+The bug report is the way you report the bugs of the software available in this repository. First, fill in the title of your documentation request, starting with the label [BUG], and fill in the form. When finished, your bug report should look like that example bellow:
 
 ### [BUG] The title of my bug report
 
