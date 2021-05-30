@@ -21,6 +21,7 @@ MIN, MAX values and APERTURE for each parameter in the following macros.
 #define Rnip_MAX 4
 #define Rnip_MIN 0
 #define RNIP_APERTURE Rnip_MAX-Rnip_MIN
+```
 
 * RN search window:
 
