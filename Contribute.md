@@ -28,15 +28,15 @@ Where **ID** means the issue id number. Example, following this rule for the iss
 - For an issue of the type _Documentation request_, the branch name should be **documentation/issue/22**
 - For an issue of the type _Bug report_, the branch name should be **hotfix/issue/22**
 
-The purpose of this nomination is to allow the developer to identify the issue related with the solution implemented in the branch throughout the branch name.
+The purpose of this nomination rule is to allow the developer to identify the issue related with the branch throughout the branch name.
 
 ### 3.2 Branch opening and merging rules
 
 The default branch (main or master) and development branch names follow the rules below:
 
-- The development branch is opened by the repository's administrator, and its name is 'develop/VERSION' ('VERSION' means the current tag version being developed, example develop/1.1.0 mean this branch is the development branch of the 1.1.0 version)
+- The development branch is opened by the repository's administrator, and its name is **develop/VERSION** ('VERSION' means the current tag version being developed, example develop/1.1.0 mean this branch is the development branch of the 1.1.0 version)
 
-- The default branch is _main_ (or master) and only the repository's administrator can modify it
+- The default branch is _main_ (or _master_) and only the repository's administrator can modify it
 
 The branch merge follows _gitflow_ rules:
 
@@ -65,19 +65,19 @@ problems in commit 228cc06
 
 If your modification is small, one variable name, or code line, for example, the commit message can have only the title. Avoid comments in the code to explain your modification, this can be done in the commit message properly. If your explanation is quite long (more than two paragraphs), it is better to split your modification into two commits or more with shorter and clear commit messages.
 
-If you add a new file, it is important to add descriptive headers in the top of your source code following the template below (This is an example for a python source code, though the required informations are the same for all source files):
+If you add a new file, it is important to add descriptive headers in the top of your source code following the template below (This is an example for a python source code, though the required information are the same for all source files):
 
 ```py
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 #
-# Program Name
+# Program Name (Python)
 # 
 # Purpose: Test vfsa program in multiple interfaces model.
 # 
 # Site: https://dirack.github.io
 # 
-# Programer: Rodolfo A C Neves (Dirack) 26/03/2020
+# Programmer: Rodolfo A C Neves (Dirack) 26/03/2020
 # 
 # Email: rodolfo_profissional@hotmail.com
 # 
@@ -86,7 +86,7 @@ If you add a new file, it is important to add descriptive headers in the top of 
 
 ## 5. _Push_ your contribution to this repository
 
-After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command (substitute \<type\> for _feature_, _documetation_, _test_, or _hostfix_, as described in step 3):
+After you check your modifications and commit history are following the required steps above, you can push them to your forked version of this repository with the following command (substitute \<type\> for _feature_, _documentation_ or _hotfix_, as described in step 3):
 
 ```sh
 ~$ git push origin <type>/issue/ID
