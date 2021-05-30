@@ -11,7 +11,10 @@ should be RN, RNIP and BETA respectively.
 
 ```c
 /* RSF files I/O */
-        sf_file in; // Traveltime surface with the output dimensions
-        sf_file out; // Non-hyperbolic traveltime surface output
-        sf_file par; // RN, RNIP and BETA parameters
+sf_file in; // Traveltime surface with the output dimensions
+sf_file out; // Non-hyperbolic traveltime surface output
+sf_file par; // RN, RNIP and BETA parameters
 ```
+
+The logic of the program is straightforward. It loops through h and m coordinates of the traveltime surface and 
+it calculates the traveltime function for each t(m,h) using the [non-hyperbolic CRS formula](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation). 
