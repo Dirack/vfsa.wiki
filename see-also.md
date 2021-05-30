@@ -2,7 +2,7 @@
 
 ## Sponsor this project
 
-- [Sponsorship](https://apoia.se/gpgeof)
+- [GPGEOF Sponsorship program](https://apoia.se/gpgeof)
 
 ## Follow me:
 - [Linkedin](https://www.linkedin.com/in/rodolfodirack)
