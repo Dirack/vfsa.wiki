@@ -14,6 +14,8 @@ sf_file out; // Non-hyperbolic traveltime surface output
 sf_file par; // RN, RNIP and BETA parameters
 ```
 
+## Reading parameters file
+
 The output file "out" is the traveltime surface for RN, RNIP and BETA that are read from "par" file. The first 3 values in "par" file
 should be RN, RNIP and BETA respectively. They are read and stored in a temporary c vector as follows:
 
@@ -25,6 +27,8 @@ RN = c[0];
 RNIP = c[1];
 BETA  = c[2];
 ```
+
+## Non-hyperbolic CRS surface calculation
 
 The logic of the program is straightforward. It loops through h and m coordinates of the traveltime surface and 
 it calculates the traveltime function for each t(m,h) using the [non-hyperbolic CRS formula](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation). 
@@ -52,6 +56,8 @@ it calculates the traveltime function for each t(m,h) using the [non-hyperbolic 
                 } /* Loop over half-offset */
         } /* Loop over CMP*/
 ```
+
+## Output
 
 After the main loop it prepares the axis of the output file "out" (ax, ay and az) and it writes them in the "out" file.
 
