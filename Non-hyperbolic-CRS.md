@@ -9,7 +9,7 @@ The Non-hyperbolic CRS traveltime approximation is shown bellow:
 
 ![non-hyperbolic crs](https://github.com/Dirack/vfsa/blob/master/images/ncrs.png)
 
-Where h is the half-offset and d is the central CMP m0 of the approximation and a CMP m in the m0 neighborhood.
+Where h is the half-offset and d=m-m0 is the difference between the central CMP m0 coordinate and a CMP m in the m0 neighborhood.
 
 Function F is given by:
 
