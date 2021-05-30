@@ -6,6 +6,8 @@
 * [Developer documentation](https://github.com/Dirack/vfsa/wiki/Developer)
   - [vfsacrsnh_lib.h (The vfsacrsnh library)](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
     - [Macro definition](https://github.com/Dirack/vfsa/wiki/Developer#macro-definition)
+    - [Signal function](https://github.com/Dirack/vfsa/wiki/Developer#signal-function)
+    - [Other functions](https://github.com/Dirack/vfsa/wiki/Developer#other-functions)
   - vfsacrsnh_lib.c (vfsacrsnh functions implementation)
   - Mvfsacrsnh.c (vfsa main program)
   - Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)
