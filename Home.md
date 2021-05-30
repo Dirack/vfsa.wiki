@@ -47,7 +47,7 @@ If you call a Madagascar program on command line without parameters, it will exh
 sfvfsacrsnh
 ```
 
-The following output is expected:
+The following output is expected (the output can be different with another vfsa version):
 
 ```
 NAME
@@ -83,6 +83,41 @@ PARAMETERS
         bool    verb=0 [y/n]    1: active mode; 0: quiet mode
 SOURCE
         user/vfsa/Mvfsacrsnh.c
+VERSION
+        3.0
+(END)
+```
+
+```sh
+sfnhcrssurf
+```
+
+The following output is expected (the output can be different with another vfsa version):
+
+```
+NAME
+        sfnhcrssurf
+DESCRIPTION
+        Version 1.0 - Build Non-Hyperbolic CRS approximation surface giver RN, RNIP and BETA parameters.
+SYNOPSIS
+        sfnhcrssurf < in.rsf param=par.rsf > out.rsf m0=0 v0=1.5 t0=1.5 verb=0
+COMMENTS
+        
+        Programer: Rodolfo A. C. Neves (Dirack) 19/09/2019
+        
+        Email:  rodolfo_profissional@hotmail.com
+        
+        License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
+        
+        
+PARAMETERS
+        float   m0=0    central CMP of the approximation (Km) 
+        file    param=  auxiliary input file name
+        float   t0=1.5  Normal ray traveltime (s) 
+        float   v0=1.5  Near surface velocity (Km/s) 
+        bool    verb=0 [y/n]    1: active mode; 0: quiet mode
+SOURCE
+        user/vfsa/Mnhcrssurf.c
 VERSION
         3.0
 (END)
