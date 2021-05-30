@@ -15,6 +15,10 @@ Function F is given by:
 
 ![function F](https://github.com/Dirack/vfsa/blob/master/images/fd.png)
 
+The c parameter is:
+
+![c](https://github.com/Dirack/vfsa/blob/master/images/c.png)
+
 The a1 parameters is:
 
 ![a1](https://github.com/Dirack/vfsa/blob/master/images/as.png)
