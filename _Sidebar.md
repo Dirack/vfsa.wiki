@@ -9,6 +9,7 @@
     - [Signal function](https://github.com/Dirack/vfsa/wiki/Developer#signal-function)
     - [Other functions](https://github.com/Dirack/vfsa/wiki/Developer#other-functions)
   - [vfsacrsnh_lib.c (vfsacrsnh functions implementation)](https://github.com/Dirack/vfsa/wiki/Developer2)
+    - [getrandomnumberbetween0and1](https://github.com/Dirack/vfsa/wiki/Developer2#getrandomnumberbetween0and1)
   - [Mvfsacrsnh.c (vfsa main program)](https://github.com/Dirack/vfsa/wiki/Developer3)
   - [Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)](https://github.com/Dirack/vfsa/wiki/Developer1)
 * [Suggestions and bug report](https://github.com/Dirack/vfsa/wiki/Sugestions-and-bug-report)
