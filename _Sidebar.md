@@ -4,6 +4,8 @@
 * [Release history](https://github.com/Dirack/vfsa/wiki/Release-history)
 * [Contribute](https://github.com/Dirack/vfsa/wiki/Contribute)
 * [User documentation](https://github.com/Dirack/vfsa/wiki/user#user-documentation)
+  - [sfvfsacrsnh](https://github.com/Dirack/vfsa/wiki/user/_edit#sfvfsacrsnh)
+  - [sfnhcrssurf](https://github.com/Dirack/vfsa/wiki/user/_edit#sfnhcrssurf)
 * [Developer documentation](https://github.com/Dirack/vfsa/wiki/Developer)
   - [vfsacrsnh_lib.h (The vfsacrsnh library)](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
     - [Macro definition](https://github.com/Dirack/vfsa/wiki/Developer#macro-definition)
