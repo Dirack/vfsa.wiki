@@ -2,6 +2,9 @@
 
 ## sfvfsacrsnh
 
+Zero offset CRS parameter inversion of RN, RNIP, BETA with Very Fast Simulated Aneeling (VFSA) Global Optimization.
+This program uses the Non-Hyperbolic CRS approximation to fit data cube and get the parameters (Fomel, 2013).
+
 ```sh
 sfvfsacrsnh < in.rsf > out.rsf om0=0.0 dm0=0.1 nm0=1 v0=1.5 ot0=0.0 dt0=0.1 nt0=1 c0=0.5 temp0=10 repeat=1 verb=0
 ```
@@ -57,6 +60,8 @@ For more details, please check out our [usage examples](https://github.com/Dirac
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/user#user-documentation)
 
 ## sfnhcrssurf
+
+Build Non-Hyperbolic CRS approximation surface for RN, RNIP and BETA parameters given.
 
 ```sh
 sfnhcrssurf < in.rsf param=par.rsf > out.rsf m0=0 v0=1.5 t0=1.5 verb=0
