@@ -31,10 +31,10 @@ There is an example of parameters file bellow generated using om0=3, dm0=1, nm0=
 in:
     in="/home/dirack/rsfdata/doc/usage/fullParametersOptimization/crsParameters.rsf@"
     esize=4 type=float form=native 
-    n1=8           d1=1           o1=0          label1="parameters" unit1="" 
-    n2=6           d2=1           o2=0          label2="(t0,m0) index" unit2="" 
+    n1=8           d1=1           o1=0          label1="parameters" unit1="RN, RNIP, BETA, Semblance, C0, Temp0, t0, m0" 
+    n2=6           d2=1           o2=0          label2="(t0,m0)" unit2="index" 
     n3=1           d3=1           o3=0          label3="" unit3="" 
-	48 elements 192 bytes
+	48 elements 192 byte
 ```
 
 So, it will be 6 (t0, m0) pairs organized by index 0 to 5 in the n2 axis (because nt0 x nm0 = 6). These pairs are: (1.1,3), (1.2,3), (1.1,4), (1.2,4), (1.1,5) and (1.2,5) as determined by the command line parameters above.
@@ -56,4 +56,19 @@ For more details, please check out our [usage examples](https://github.com/Dirac
 
 ## sfnhcrssurf
 
+```sh
 sfnhcrssurf < in.rsf param=par.rsf > out.rsf m0=0 v0=1.5 t0=1.5 verb=0
+```
+
+This program receives a surface template and generates the output with the same dimensions. The param file is the parameters file generated
+with sfvfsacrsnh. The output is the non-hyperbolic CRS surface centered in (m0,t0) for a near surface model equal to v0.
+There is an example bellow of how to call this program in a SConstruct:
+
+```py
+Flow('crsAppSurface',['dataReflectionSurface','crsParameters'],
+        '''
+        nhcrssurf param=${SOURCES[1]} m0=%g v0=%g t0=%g verb=y
+        ''' % (m0,v0,t0))
+```
+
+For more details, please check out our [usage examples](https://github.com/Dirack/vfsa/tree/master/doc/usage).
