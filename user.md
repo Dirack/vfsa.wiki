@@ -54,7 +54,7 @@ Flow('crsParameters','dataCube',
 
 For more details, please check out our [usage examples](https://github.com/Dirack/vfsa/tree/master/doc/usage).
 
-[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/user)
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/user#user-documentation)
 
 ## sfnhcrssurf
 
@@ -75,4 +75,4 @@ Flow('crsAppSurface',['dataReflectionSurface','crsParameters'],
 
 For more details, please check out our [usage examples](https://github.com/Dirack/vfsa/tree/master/doc/usage).
 
-[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/user)
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/user#user-documentation)
