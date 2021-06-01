@@ -3,6 +3,7 @@
 * [What is non-hyperbolic CRS?](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS)
 * [Release history](https://github.com/Dirack/vfsa/wiki/Release-history)
 * [Contribute](https://github.com/Dirack/vfsa/wiki/Contribute)
+* [User documentation](https://github.com/Dirack/vfsa/wiki/user#user-documentation)
 * [Developer documentation](https://github.com/Dirack/vfsa/wiki/Developer)
   - [vfsacrsnh_lib.h (The vfsacrsnh library)](https://github.com/Dirack/vfsa/wiki/Developer#vfsacrsnh_libh-the-vfsacrsnh-library)
     - [Macro definition](https://github.com/Dirack/vfsa/wiki/Developer#macro-definition)
