@@ -28,3 +28,9 @@ the result by 1000 again. And because we need more precision we cast it to float
 ```c
 return (float) rand()%1000/1000;
 ```
+
+## disturbParameters
+
+## nonHyperbolicCRSapp
+
+## semblance
