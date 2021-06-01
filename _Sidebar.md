@@ -10,6 +10,7 @@
     - [Other functions](https://github.com/Dirack/vfsa/wiki/Developer#other-functions)
   - [vfsacrsnh_lib.c (vfsacrsnh functions implementation)](https://github.com/Dirack/vfsa/wiki/Developer2)
     - [getrandomnumberbetween0and1](https://github.com/Dirack/vfsa/wiki/Developer2#getrandomnumberbetween0and1)
+    - [getVfsaIterationTemperature](https://github.com/Dirack/vfsa/wiki/Developer2#getvfsaiterationtemperature)
     - [disturbParameters](https://github.com/Dirack/vfsa/wiki/Developer2#disturbparameters)
     - [nonHyperbolicCRSapp](https://github.com/Dirack/vfsa/wiki/Developer2#nonhyperboliccrsapp)
     - [nonHyperbolicCRSapp](https://github.com/Dirack/vfsa/wiki/Developer2#semblance)
