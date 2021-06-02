@@ -101,6 +101,12 @@ hMAX and mMAX macros.
 
 The non-hyperbolic CRS function is defined in [The non-hyperbolic CRS traveltime approximation](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation) section of this wiki.
 
+The window is defined in a rectangle in  center of this time
+
+```c
+float m0_index=(int)(m0/dm);
+```
+
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
 
 ## semblance
