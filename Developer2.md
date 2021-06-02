@@ -62,6 +62,16 @@ expf(x);
 
 ## disturbParameters
 
+This function follows the disturb parameters step of the VFSA algorithm (please refer to
+["What is VFSA: vfsa algorithm"](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA)#vfsa-algorithm) for details).
+The disturbance is generated in each VFSA iteration. Because VFSA is a Simulated Annealing algorithm (please refer to ["VFSA adaptation for geophysical problems"](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA)#vfsa-adaptation-for-geophysical-problems) for details), each iterations has its own value of temperature simulating a slow cooling schedule.
+To ensure random disturbance we use [getRandomNumberBetween0and1()](https://github.com/Dirack/vfsa/wiki/Developer2#getrandomnumberbetween0and1) function to generate a random number to be used in the disturbance function as follows:
+
+```c
+u=getRandomNumberBetween0and1();
+disturbance = signal(u - 0.5) * temperature * (pow( (1+temperature),fabs(2*u-1) )-1);
+```
+
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
 
 ## nonHyperbolicCRSapp
