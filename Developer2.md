@@ -101,10 +101,22 @@ hMAX and mMAX macros (image bellow).
 
 <img src="https://github.com/Dirack/vfsa/blob/master/res/rect.png" width=500>
 
-The non-hyperbolic CRS function is defined in [The non-hyperbolic CRS traveltime approximation](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation) section of this wiki.
+The non-hyperbolic CRS function is defined in [The non-hyperbolic CRS traveltime approximation](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation) section of this wiki as a function of the RN, RNIP and BETA parameters.
 
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
 
 ## semblance
+
+This function computes the semblance between the non-hyperbolic CRS surface approximation obtained with the function
+[nonHyperbolicCRSapp()](https://github.com/Dirack/vfsa/wiki/Developer2#nonHyperbolicCRSapp) and the seismic reflection data.
+The non-hyperbolic CRS function is stored in the 'teta' vector updated as follows:
+
+```c
+nonHyperbolicCRSapp(teta,m0,dm,om,dh,oh,t0,v0,RN,RNIP,BETA);
+```
+
+This function loops over half-offset x CMP samples in the non-hyperbolic CRS surface in the window where this
+surface is defined. And it uses the time teta(h,m) to locate the correspondent sample in the seismic reflection data to
+stack in the semblance function A(h,m,teta(h,m)).
 
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
