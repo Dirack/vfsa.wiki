@@ -72,6 +72,25 @@ u=getRandomNumberBetween0and1();
 disturbance = signal(u - 0.5) * temperature * (pow( (1+temperature),fabs(2*u-1) )-1);
 ```
 
+So, this calculated disturbance is used to disturb 'parameter' vector inside the aperture of a search window defined with
+[macro definition](https://github.com/Dirack/vfsa/wiki/Developer#macro-definition). We use an if to check and keep the
+disturbed parameter inside the search window.
+For instance, for RN parameter:
+
+```c
+/* Disturb RN */
+
+disturbedParameter[0] = parameter[0] + disturbance * (RN_APERTURE);
+				
+if (disturbedParameter[0] >= Rn_MAX || disturbedParameter[0] <= Rn_MIN) {
+
+	disturbedParameter[0] = (RN_APERTURE) * getRandomNumberBetween0and1() + Rn_MIN;
+		
+}
+```
+
+This process is done for each parameter in the parameters vector.
+
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
 
 ## nonHyperbolicCRSapp
