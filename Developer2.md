@@ -117,6 +117,16 @@ nonHyperbolicCRSapp(teta,m0,dm,om,dh,oh,t0,v0,RN,RNIP,BETA);
 
 This function loops over half-offset x CMP samples in the non-hyperbolic CRS surface in the window where this
 surface is defined. And it uses the time teta(h,m) to locate the correspondent sample in the seismic reflection data to
-stack in the semblance function A(h,m,teta(h,m)).
+stack the amplitudes A(h,m,teta(h,m)).
+
+In the definition of the semblance function bellow, the variable x represents the amplitude sample in function of time t.
+The semblance function is the sum of the amplitudes in the window divided by sum of the amplitudes squared. This summation
+is divided by the number of samples in the window.
+
+<img src="https://github.com/Dirack/vfsa/blob/master/res/Screenshot%20from%202021-06-02%2014-58-43.png">
+
+The stack window is the non-hyperbolic CRS surface in the rectangle where that surface is defined. So,
+the semblance is a value between 0 and 1 of amplitudes stacking of the seismic reflection data over a surface.
+And it will be closer to 1 if thi
 
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
