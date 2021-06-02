@@ -96,16 +96,12 @@ This process is done for each parameter in the parameters vector.
 ## nonHyperbolicCRSapp
 
 This function returns the non-hyperbolic CRS surface to be used in the [semblance](https://github.com/Dirack/vfsa/wiki/Developer2#semblance) function to compute the semblance between this non-hyperbolic approximation and the seismic reflection data. This time function
-is calculated for each half-offset x CMP coordinates in a loop. This coordinates are calculate in a window defined by
-hMAX and mMAX macros.
+is calculated for each half-offset x CMP coordinates in a loop. This time function is calculated in a window defined by
+hMAX and mMAX macros (image bellow).
+
+<img src="https://github.com/Dirack/vfsa/blob/master/res/rect.png" width=500>
 
 The non-hyperbolic CRS function is defined in [The non-hyperbolic CRS traveltime approximation](https://github.com/Dirack/vfsa/wiki/Non-hyperbolic-CRS#the-non-hyperbolic-crs-traveltime-approximation) section of this wiki.
-
-The window is defined in a rectangle in  center of this time
-
-```c
-float m0_index=(int)(m0/dm);
-```
 
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
 
