@@ -17,7 +17,7 @@
     - [getVfsaIterationTemperature](https://github.com/Dirack/vfsa/wiki/Developer2#getvfsaiterationtemperature)
     - [disturbParameters](https://github.com/Dirack/vfsa/wiki/Developer2#disturbparameters)
     - [nonHyperbolicCRSapp](https://github.com/Dirack/vfsa/wiki/Developer2#nonhyperboliccrsapp)
-    - [nonHyperbolicCRSapp](https://github.com/Dirack/vfsa/wiki/Developer2#semblance)
+    - [semblance](https://github.com/Dirack/vfsa/wiki/Developer2#semblance)
   - [Mvfsacrsnh.c (vfsa main program)](https://github.com/Dirack/vfsa/wiki/Developer3)
   - [Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)](https://github.com/Dirack/vfsa/wiki/Developer1)
 * [Suggestions and bug report](https://github.com/Dirack/vfsa/wiki/Sugestions-and-bug-report)
