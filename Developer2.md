@@ -127,6 +127,6 @@ is divided by the number of samples in the window.
 
 The stack window is the non-hyperbolic CRS surface in the rectangle where that surface is defined. So,
 the semblance is a value between 0 and 1 of amplitudes stacking of the seismic reflection data over a surface.
-And it will be closer to 1 if thi
+And it will be closer to 1 if thes approximation surface fits the data (please refer to ["What is VFSA?"](https://github.com/Dirack/vfsa/wiki/Very-Fast-Simulated-Anneling-(VFSA)) to see an image of this stacking process).
 
 [:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/Developer2#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
