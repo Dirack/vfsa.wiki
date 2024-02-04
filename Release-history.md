@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [v2.0.2](https://github.com/Dirack/vfsa/releases/tag/v2.0.2) (Beta) - 2024-02-03
 
-Add DevOps functionalities and new tests of parameters
+Add DevOps functionalities and new tests of parameters.
 Generate convergence graphs and test for fixed temp0 and c0
 
 ## Added
