@@ -11,6 +11,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## RELEASED
 
+## [v2.0.2](https://github.com/Dirack/vfsa/releases/tag/v2.0.2) (Beta) - 2024-02-03
+
+Add DevOps functionalities and new tests of parameters
+Generate convergence graphs and test for fixed temp0 and c0
+
+## Added
+- 9c9e14c Add convergence graph option for tests with VFSA
+
+## Changed
+- 4af13dc [docs](docs directory): Add a contributing file
+
+## Removed
+- 1f72747 Stop using travis CI. Use github actions
+
+## Development
+- 09fb56d Script to autogenerate release message
+- 70c8ff2 Update CD script for changelog generation
+- db069ca Move Dockerfile to infra directory and update CI/CD actions
+- fece94b Update CI/CD workflows
+- 645e120 Add a commit message template and a configuration script
+
 ## [v2.0.1](https://github.com/Dirack/vfsa/releases/tag/v2.0.1) (Stable) - 2022-01-07
 
 ### CHANGED
