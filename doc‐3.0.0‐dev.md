@@ -2,7 +2,15 @@
 
 Please check out all the functionalities available for developers in this version of the VFSA package.
 
+- [A Framework for debugging the VFSA package with GNU Debugger (GDB)](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#a-framework-for-debugging-the-vfsa-package-with-gnu-debugger-gdb)
+- [Scripts and templates for development configuration](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#scripts-and-templates-for-development-configuration)
+- [Unit tests directory](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#unit-tests-directory)
+- [Package programs](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#package-programs)
+- [Package libraries](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#package-libraries)
+
 ## A Framework for debugging the VFSA package with GNU Debugger (GDB)
+
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#300---developer-documentation)
 
 The 'debug' directory is a framework for debugging the package using GNU Debugger (GDB). You can use the Makefile in this directory
 to generate programs versions for debugging sessions with gdb. This Makefile will also generate test files needed by the programs
@@ -21,6 +29,8 @@ This can be done using the '.configure' script available in this directory.
 For more details, please read the [README.md](https://github.com/Dirack/vfsa/tree/v3.0.0/infra#infrastructure-directory-for-devops-configurations-and-files) file available in the infra directory
 
 ## Unit tests directory
+
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#300---developer-documentation)
 
 This version contains several unit tests to increase package's code quality. These tests are available in the 'test' directory.
 In this directory there is a Makefile to call all the default tests in the package's test suite. This Makefile uses a variable
@@ -44,10 +54,14 @@ For more details of how to execute the unit tests of the package, please read th
 
 ## Package programs
 
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#300---developer-documentation)
+
 - [Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90Mnhcrssurf.c#mnhcrssurfc-the-utilitarian-to-build-non-hyperbolic-crs-surfaces)
 - [Mvfsacrsnh.c (vfsa main program)](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90Mvfsacrsnh.c#mvfsacrsnhc-vfsa-main-program)
 
 ## Package libraries
+
+[:arrow_up: Back to top](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev#300---developer-documentation)
 
 - vfsacrsnh_lib:
   - [The vfsacrsnh library](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90vfsacrsnh_lib.h#vfsacrsnh_libh-the-vfsacrsnh-library) 
