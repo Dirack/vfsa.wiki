@@ -50,5 +50,5 @@ For more details of how to execute the unit tests of the package, please read th
 ## Package libraries
 
 - vfsacrsnh_lib:
-  - [Header](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90vfsacrsnh_lib.h#vfsacrsnh_libh-the-vfsacrsnh-library) 
-  - [Implementation](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90vfsacrsnh_lib.c#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
+  - [The vfsacrsnh library](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90vfsacrsnh_lib.h#vfsacrsnh_libh-the-vfsacrsnh-library) 
+  - [vfsacrsnh functions implementation](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90vfsacrsnh_lib.c#vfsacrsnh_libc-vfsacrsnh-functions-implementation)
