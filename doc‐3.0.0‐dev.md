@@ -41,3 +41,8 @@ The following tests directory are already available
 ```
 
 For more details of how to execute the unit tests of the package, please read the [README.md](https://github.com/Dirack/vfsa/tree/v3.0.0/test#tests-directory) file available in the test directory
+
+## Package programs
+
+- [Mnhcrssurf.c (the utilitarian to build non-hyperbolic CRS surfaces)](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90Mnhcrssurf.c#mnhcrssurfc-the-utilitarian-to-build-non-hyperbolic-crs-surfaces)
+- [Mvfsacrsnh.c (vfsa main program)](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0%E2%80%90dev%E2%80%90Mvfsacrsnh.c#mvfsacrsnhc-vfsa-main-program)
