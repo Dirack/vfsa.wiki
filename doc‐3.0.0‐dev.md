@@ -18,7 +18,7 @@ For more details and examples, please read the [README.md](https://github.com/Di
 In the 'infra' directory there is several scripts and templates tha can be used to load development configurations automatically.
 This can be done using the '.configure' script available in this directory.
 
-For more details, please read the [README.md](https://github.com/Dirack/vfsa/tree/v3.0.0/infra#infrastructure-directory-for-devops-configurations-and-files) file available in this directory
+For more details, please read the [README.md](https://github.com/Dirack/vfsa/tree/v3.0.0/infra#infrastructure-directory-for-devops-configurations-and-files) file available in the infra directory
 
 # Unit tests directory
 
@@ -39,3 +39,5 @@ The following tests directory are already available
 ├── test_parameters # For tests related with parameters choose
 └── Unity # Unity framework for unit tests in C language
 ```
+
+For more details of how to execute the unit tests of the package, please read the [README.md](https://github.com/Dirack/vfsa/tree/v3.0.0/test#tests-directory) file available in the test directory
