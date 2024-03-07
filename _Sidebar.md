@@ -4,7 +4,7 @@
 * [Release history (Changelog)](https://github.com/Dirack/vfsa/wiki/Release-history)
 * [Contribute](https://github.com/Dirack/vfsa/wiki/Contribute)
 * Documentation:
-  - 3.0.0 (Stable) - [[ User documentation ]]() [[ Developer documentation ]]()
+  - [3.0.0 (Stable)](https://github.com/Dirack/vfsa/wiki/doc%E2%80%903.0.0#300---stable-release)
 * [Suggestions and bug report](https://github.com/Dirack/vfsa/wiki/Sugestions-and-bug-report)
 * [Authors and Disclaimer](https://github.com/Dirack/vfsa/wiki/authors)
 * [See also](https://github.com/Dirack/vfsa/wiki/see-also)
